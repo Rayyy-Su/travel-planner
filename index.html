@@ -14,4 +14,15 @@
   .ticket{padding:16px 18px}
   .time{white-space:pre-line}
 }
-</style></head><body><aside><div class="brand"><h1>✦ 旅行手帳</h1><small>EUROPE · WINTER 2026</small></div><div class="countries"><button class="country" id="italy">🇮🇹 義大利<small>12.26 — 01.04</small></button><button class="country" id="spain">🇪🇸 西班牙<small>01.04 — 01.08</small></button></div><div class="menu"><button id="daily">▤　每日行程</button><button id="stay">⌂ 住宿與交通</button><button id="food">♨ 美食推薦 <span lang="en">Food &amp; Dining</span></button><button id="tickets">✓ 訂票與比價</button></div><div class="foot">● 公開行程分享<br>所有旅伴查看同一份已發布行程。<button class="share" id="share">複製分享網址</button></div></aside><main><nav class="dates" id="dates" aria-label="日期"></nav><section class="panel" id="panel" aria-live="polite">載入行程中…</section><div class="notice">票價、班次與節日活動為規劃參考，請以官方資訊為準。</div></main><script src="app.js?v=20261221-3"></script></body></html>
+
+summary{cursor:pointer;color:#38664f;font-weight:650;padding:10px 0}
+.filters{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:8px;margin-top:18px}
+select{width:100%;min-width:0;padding:10px;color:#173b33;border:1px solid #c7d5ca;background:white;border-radius:10px;font:inherit}
+.links{gap:6px 14px;margin-top:4px}
+.links a{display:inline-flex;align-items:center;min-height:44px}
+.steps{padding-left:22px;border-left:2px solid #dce1d5;margin-left:5px}
+.steps li{padding:6px 0 8px 4px}
+.steps li::marker{color:#bd5936;font-weight:bold}
+.steps h3{font-size:16px}
+@media(max-width:700px){.filters{grid-template-columns:repeat(2,minmax(0,1fr))}.event:has(.steps){display:block}.event:has(.steps) .time{display:flex;gap:6px;align-items:center;margin-bottom:10px}}
+</style></head><body><aside><div class="brand"><h1>✦ 旅行手帳</h1><small>EUROPE · WINTER 2026</small></div><div class="countries"><button class="country" id="italy">🇮🇹 義大利<small>12.26 — 01.04</small></button><button class="country" id="spain">🇪🇸 西班牙<small>01.04 — 01.08</small></button></div><div class="menu"><button id="daily">▤　每日行程</button><button id="stay">⌂ 住宿與交通</button><button id="food">♨ 美食推薦 <span lang="en">Food &amp; Dining</span></button><button id="tickets">✓ 訂票與比價</button></div><div class="foot">● 公開行程分享<br>所有旅伴查看同一份已發布行程。<button class="share" id="share">複製分享網址</button></div></aside><main><nav class="dates" id="dates" aria-label="日期"></nav><section class="panel" id="panel" aria-live="polite">載入行程中…</section><div class="notice">票價、班次與節日活動為規劃參考，請以官方資訊為準。</div></main><script src="app.js?v=20261221-4"></script></body></html>

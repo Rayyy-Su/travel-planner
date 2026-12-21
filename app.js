@@ -36,101 +36,145 @@ function link(text, href) {
 function place(value) {
   if (!value?.startsWith('@')) return value;
   const stay = stays[value.slice(1)];
+  if (stay?.coordinates) return stay.coordinates;
   return stay?.address ? [stay.name, stay.address].filter(Boolean).join(', ') : '';
 }
 
-function directions(origin, destination, mode = 'transit') {
-  const params = new URLSearchParams({api: 1, origin, destination, travelmode: mode});
-  return 'https://www.google.com/maps/dir/?' + params;
+function mapsUrl(action, fields) {
+  for (const key of ['query','origin','destination']) {
+    const id = pins[fields[key]];
+    if (id) fields[key + '_place_id'] = id;
+  }
+  return 'https://www.google.com/maps/' + action + '/?' + new URLSearchParams({api: 1, ...fields});
 }
 
-function links(a, day) {
+function directions(origin, destination, travelmode = 'transit') {
+  return mapsUrl('dir', {...(origin ? {origin} : {}), destination, travelmode});
+}
+
+function links(a) {
   const row = E('div', null, 'links');
-  const dest = place(a.map) || (day && a.category !== '住宿' ? a.title + ' ' + day.city : '');
-  const origin = place(a.origin);
-  if (dest) row.append(link('地圖', 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(dest)));
+  const dest = place(a.map), origin = place(a.origin), via = place(a.via);
+  if (dest) row.append(link(a.mapLabel || '地圖', mapsUrl('search', {query: dest})));
   if (origin && dest) {
-    row.append(link('路線', directions(origin, dest, a.mode)));
-    if (a.via) {
-      row.append(link('第一段', directions(origin, a.via, a.firstMode)),
-                 link('轉乘後', directions(a.via, dest)));
+    if (via) {
+      row.append(link('第一段', directions(origin, via, a.firstMode)),
+        link('第二段', directions(via, dest, a.mode)));
+    } else {
+      row.append(link(a.mode === 'walking' ? '步行導航' : '路線', directions(origin, dest, a.mode)));
     }
   }
   if (a.restaurant) {
     const shop = restaurants[a.restaurant];
-    if (shop.url) row.append(link('官方網站', shop.url));
+    row.append(link('從目前位置', directions(null, dest, 'walking')));
+    if (shop.url) row.append(link('官網', shop.url));
     if (shop.booking) row.append(link('訂位', shop.booking));
-    if (shop.hoursSource) row.append(link('營業時間參考', shop.hoursSource));
   }
-  if (a.url) row.append(link('官方訂票／資訊', a.url));
-  if (a.source) row.append(link('參考班表', a.source));
+  if (a.guide) row.append(link('景點介紹', a.guide));
+  if (a.url) row.append(link(a.estimate && a.category?.includes('·') ? '票務資訊' : '官方資訊', a.url));
+  if (a.source) row.append(link('站點與班表', a.source));
   return row;
 }
 
-// Resolve restaurant addresses first so consecutive meals use the right walking origin.
+let areas = {}, pins = {};
 function resolveStops(day) {
-  const activities = [];
-  for (const raw of day.activities) {
-    const stop = {...raw};
-    if (stop.restaurant) {
-      const shop = restaurants[stop.restaurant];
-      stop.title = shopTitle(shop);
-      stop.category = shop.category;
-      stop.map = shop.address;
-      stop.mode = 'walking';
-    }
-    if (stop.restaurant || stop.fromPrevious) {
-      stop.origin = activities.at(-1)?.map;
-    }
-    activities.push(stop);
-  }
+  const activities = day.activities.map(raw => {
+    const stop = raw.route ? {...stays.italy.routes.find(r => r.id === raw.route), ...raw} : raw;
+    if (stop.id && stop.map) areas[stop.id] = stop;
+    return stop;
+  });
+  if (day.optional) areas[day.optional.id] = day.optional;
   return {...day, activities};
 }
 
+function fold(label) {
+  const box = E('details');
+  box.append(E('summary', label));
+  return box;
+}
 function shopTitle(shop) {
   return shop.name + (shop.branch ? ' · ' + shop.branch : '') + '｜' + (shop.type || '餐飲類型待確認');
 }
 
 function shopInfo(box, shop) {
-  box.append(E('p', shop.address || '地址待確認'),
+  box.append(
     E('p', '推薦餐點 · ' + (shop.recommend || '待確認')),
     E('p', '預估消費 · ' + (shop.cost ? shop.cost + '／人' : '待確認') + '　訂位 · ' + (shop.reservation || '待確認')),
     E('p', '營業時間 · ' + (shop.hours || '待確認') + (shop.holiday ? '。' + shop.holiday : '')));
 }
 
+function areaLabel(point) {
+  return point.id === 'bridge' ? '老橋' : point.title.split('｜').at(-1);
+}
+
 function renderFood(panel, heading) {
-  heading.append(E('div', 'FOOD & DINING', 'eyebrow'), E('h2', '美食推薦'),
-    E('p', '全程餐廳與甜點店 · 已排入行程的店家可點選日期查看當天動線。'));
-  for (const [id, shop] of Object.entries(restaurants)) {
-    const visits = days.flatMap(day => day.activities.filter(a => a.restaurant === id)
-      .map(stop => ({day, stop})));
-    const card = E('div', null, 'ticket');
-    const status = shop.pending ? '待確認' : visits.length ? '已安排行程' : '待安排';
-    card.append(E('h3', shopTitle(shop)), E('span', status, 'tag'));
-    if (shop.category) card.append(E('span', shop.category));
-    if (shop.pending) card.append(E('p', '店家名稱及地址待確認。'));
-    shopInfo(card, shop);
-    if (!visits.length) {
-      card.append(E('p', '日期與時間待安排'));
-      if (shop.address || shop.url) card.append(links({restaurant: id, map: shop.address}));
-      else card.append(E('p', '官方網站與地圖待確認'));
-    }
-    for (const {day, stop} of visits) {
-      const actions = links(stop);
-      const jump = E('button', day.date.replaceAll('-', '/') + ' · ' + stop.time + ' →');
-      jump.onclick = () => {
-        if (!subset().includes(day)) country = countries.find(id =>
-          day.date >= stays[id].checkIn && day.date <= stays[id].checkOut);
-        selected = day.date;
-        view = 'daily';
-        render();
-        $('panel').querySelectorAll('.event')[day.activities.indexOf(stop)].scrollIntoView({block:'center'});
-      };
-      actions.prepend(jump);
-      card.append(actions);
-    }
-    panel.append(card);
+  heading.append(E('div', 'FOOD & DINING', 'eyebrow'), E('h2', '景點附近的美食'));
+  const list = Object.entries(restaurants).filter(([,s]) => s.country === country);
+  const entries = list.filter(([,s]) => !s.pending);
+  for (const [,s] of list.filter(([,s]) => s.pending)) {
+    heading.append(E('p', s.name + ' 尚缺完整店名與地址，暫不提供導航。'));
   }
+  if (!entries.length) {
+    heading.append(E('p','此國行程附近尚未確認指定品牌分店。'));
+    return;
+  }
+  heading.append(E('p','依 Google Maps 步行路線由近至遠排列，依現場出口、封路及人潮調整。節日及公休請行前查官網。'));
+  const filters = E('div', null, 'filters'), results = E('div');
+  heading.append(filters);
+  panel.append(results);
+  function options(select, label, values) {
+    select.replaceChildren();
+    for (const [id, name] of [['', label], ...values]) {
+      const option = E('option', name);
+      option.value = id;
+      select.append(option);
+    }
+  }
+  function filter(label, values) {
+    const select = E('select');
+    select.setAttribute('aria-label', label);
+    options(select, label, values);
+    select.onchange = refresh;
+    filters.append(select);
+    return select;
+  }
+  const unique = key => [...new Set(entries.map(([,s]) => s[key]))].map(v => [v,v]);
+  const city = filter('全部城市', unique('city'));
+  const area = filter('全部地區', []);
+  const brand = filter('全部品牌', unique('name'));
+  const limit = filter('20 分鐘內', [5,10,15].map(n => [n,n+' 分鐘內']));
+  const local = () => entries.filter(([,s]) => !city.value || city.value === s.city);
+  city.onchange = () => {
+    const ids = new Set(local().flatMap(([,s]) => Object.keys(s.near)));
+    options(area,'全部地區',Object.entries(areas).filter(([id]) => ids.has(id))
+      .map(([id,a]) => [id,areaLabel(a)]));
+    refresh();
+  };
+  function refresh() {
+    results.replaceChildren();
+    for (const [id, point] of Object.entries(areas)) {
+      if (area.value && area.value !== id) continue;
+      const matches = local().filter(([,s]) => (!brand.value || brand.value === s.name)
+        && s.near[id]?.minutes <= Number(limit.value || 20)).sort((a,b) => a[1].near[id].meters - b[1].near[id].meters);
+      if (!matches.length) continue;
+      const group = fold(matches[0][1].city + ' · ' + areaLabel(point) + '（' + matches.length + '）');
+      group.className = 'ticket';
+      group.open = !!area.value;
+      for (const [key,s] of matches) {
+        const card = E('article', null, 'alternative');
+        const {minutes:n, meters} = s.near[id];
+        const label = n <= 5 ? '非常近' : n <= 10 ? '附近' : n <= 15 ? '可順遊' : '稍遠';
+        card.append(E('h3', shopTitle(s)),E('span',label+' · 約 '+n+' 分／'+meters+' m','tag'),E('p',s.address));
+        const info = fold('營業時間、餐點與消費');
+        shopInfo(info,s);
+        card.append(info,links({restaurant:key,map:s.name+', '+s.address,origin:point.map,mode:'walking'}));
+        group.append(card);
+      }
+      results.append(group);
+    }
+    if (!results.childElementCount) results.append(E('p','沒有符合條件的分店，請調整篩選。','ticket'));
+  }
+  city.onchange();
 }
 
 function details(a, day, className) {
@@ -142,14 +186,33 @@ function details(a, day, className) {
     info.append(E('span', category, 'tag'));
   }
   if (a.transport) info.append(E('span', a.transport));
-  box.append(info);
-  if (a.restaurant) shopInfo(box, restaurants[a.restaurant]);
+  if (info.childElementCount) box.append(info);
+
   if (a.notes) box.append(E('p', a.notes));
-  if (a.estimate > 0 && !a.notes?.includes('€')) box.append(E('p', '參考費用 €' + a.estimate));
-  box.append(links(a, day));
+  if (a.estimate > 0 && !a.steps && !a.info && !a.notes?.includes('€')) box.append(E('p', '參考費用 €' + a.estimate));
+  if (a.steps) {
+    const steps = E('ol',null,'steps');
+    for (const step of a.steps) {
+      const li = E('li');
+      li.append(details(step,null));
+      steps.append(li);
+    }
+    box.append(steps);
+  }
+  if (a.info) {
+    const more = fold(a.steps ? '票價明細與轉乘須知' : '開放時間與參觀須知');
+    more.append(E('p',a.info));
+    box.append(more);
+  }
+  const actions = links(a);
+  if (actions.childElementCount) box.append(actions);
   if (a.alternative) {
     const alt = stays.italy.routes.find(route => route.id === a.alternative);
-    if (alt) box.append(details(alt, null, 'alternative'));
+    if (alt) {
+      const backup = fold('改搭計程車');
+      backup.append(details(alt,null,'alternative'));
+      box.append(backup);
+    }
   }
   return box;
 }
@@ -173,8 +236,8 @@ function renderTickets(panel, heading) {
       for (const item of [a, alt].filter(item => item?.url)) {
         const row = E('div', null, 'ticket');
         row.append(E('h3', d.date.slice(5) + ' · ' + item.title),
-          E('p', item.estimate ? '參考 €' + item.estimate : item.notes || '價格請查官方網站'), links(item, d));
-        if (/高鐵|火車|Leonardo/.test(item.transport || '')) {
+          E('p', item.estimate ? '參考 €' + item.estimate : item.notes || '價格請查官方網站'), links(item));
+        if (/高鐵/.test(item.transport || '')) {
           const comparison = E('div', null, 'links');
           comparison.append(link('Trenitalia', 'https://www.trenitalia.com/'),
             link('Italo', 'https://www.italotreno.com/'), link('Trainline', 'https://www.thetrainline.com/'));
@@ -213,6 +276,8 @@ function render() {
   heading.append(E('div', y + ' 年 ' + m + ' 月 ' + date + ' 日 · 星期' + week(day.date), 'eyebrow'), E('h2', day.title));
   const meta = E('div');
   meta.append(E('span', day.pace, 'tag'), E('span', day.city));
+  const count = day.activities.filter(a => a.id && !a.route).length;
+  if (count) meta.append(E('span', ' · ' + count + ' 個主要區域'));
   heading.append(meta, E('p', day.summary));
   const events = E('div', null, 'events');
   for (const a of day.activities) {
@@ -233,6 +298,12 @@ function render() {
     events.append(row);
   }
   panel.append(events);
+  if (day.optional) {
+    const extra = fold('○ 備選景點');
+    extra.className = 'ticket';
+    extra.append(details(day.optional,null,'alternative'));
+    panel.append(extra);
+  }
 }
 
 for (const id of countries) $(id).onclick = () => {
@@ -286,7 +357,7 @@ async function loadItinerary(file) {
     if (file) {
       source = await file.text();
     } else {
-      const response = await fetch('./itinerary.json?v=3', {cache: 'no-store'});
+      const response = await fetch('./itinerary.json?v=4', {cache: 'no-store'});
       if (!response.ok) {
         showLoadOptions('無法取得 itinerary.json（HTTP ' + response.status + '），請確認行程檔已發布。');
         return;
@@ -302,6 +373,8 @@ async function loadItinerary(file) {
     }
     message = '無法顯示行程，請檢查日期和活動欄位。';
     ({days, stays, restaurants = {}} = data);
+    areas = {...data.areas};
+    pins = data.pins || {};
     days = days.map(resolveStops);
     render();
   } catch (error) {

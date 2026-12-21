@@ -11,16 +11,16 @@
         {
           "title": "飯店 ⇄ Laurentina ⇄ 市中心",
           "transport": "762 環線 · 步行約 5–10 分鐘，公車約 15–25 分鐘",
-          "notes": "去程從 Arcidiacono（74863）搭到 Gaurico/Stazione Metro Laurentina（82683），轉 Metro B。回程在 Gaurico（82148）確認車輛往 Gradi 方向。762 兩次經過地鐵站，請核對站牌。",
+          "notes": "步行至 Arcidiacono/Giorgi，搭 762 經 Paravia、Gradi 至 Gaurico/Stazione Metro Laurentina，轉 B 線。回程找 82148 站牌。",
           "origin": "@italy",
-          "map": "Laurentina Metro B, Roma",
-          "via": "Fermata Arcidiacono, Via dell’Arcidiacono, Roma",
+          "map": "Metro Laurentina, Roma, Italia",
+          "via": "Arcidiacono/Giorgi, Via dell’Arcidiacono, Roma, Italia",
           "url": "https://viaggiacon.atac.roma.it/?cercaLinee=1&lineCode=762&pathCode=762A",
           "firstMode": "walking"
         },
         {
           "title": "候車與末班",
-          "notes": "近期參考班距約 20–30 分鐘，晚間可能等近 50 分鐘。12/26 採假日班表，12/28–30 採學校放假平日班表。旅程各日 762 到站時間待確認。地圖會依查詢時間重算路線。",
+          "notes": "12/26 Santo Stefano 採假日班表。762 可能久候，當日末班及各站到站時間待查。",
           "source": "https://www.transitlive.fi/routes/it/roma/atac/bus-762/"
         },
         {
@@ -31,9 +31,9 @@
         {
           "title": "飯店 → Roma Termini",
           "transport": "762 → Laurentina → Metro B · 估 65–100 分鐘",
-          "notes": "一般時段估 €1.50／人。12/29 和 1/2 搭早班高鐵，建議另約計程車直達。",
+          "notes": "12/30、12/31 早班高鐵建議叫車，估 €30–50／車，未預訂。",
           "origin": "@italy",
-          "map": "Roma Termini, Roma"
+          "map": "Roma Termini, Roma, Italia"
         },
         {
           "title": "跨年與元旦",
@@ -41,39 +41,137 @@
           "url": "https://www.atac.roma.it/tempo-reale/il-piano-della-mobilita%27-per-le-festivita%27-natalizie--tre-linee-free--metro-e-bus-potenziati-e-l--abbonamento-speciale-a-10-euro"
         },
         {
-          "title": "FCO ⇄ 飯店",
-          "notes": "羅馬市白色計程車往返約 30–50 分鐘／趟。飯店在城牆外，市中心固定價不適用。符合 GRA 環道內往返 FCO 條件時，市定上限 €80。私人接送另詢價。",
-          "origin": "@italy",
-          "map": "Fiumicino Aeroporto, FCO, Italy",
+          "title": "備案｜FCO ⇄ 飯店・白色計程車",
+          "notes": "正規排班區搭車，約 30–50 分，按表估 €50–80／車。飯店在城牆外，不適用市中心固定價。",
+          "origin": "Fiumicino Aeroporto, Fiumicino, Italia",
+          "map": "@italy",
           "mode": "driving",
-          "url": "https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf"
+          "url": "https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf",
+          "id": "taxi"
         },
         {
-          "title": "FCO → 飯店（大眾運輸備選）",
+          "title": "FCO → 飯店｜FL1 · B 線 · 762",
           "category": "交通",
-          "transport": "FL1 火車 → Metro B → 762 · 約 90–135 分鐘",
-          "notes": "12/26 為假日，FL1 通常每 30 分鐘一班。搭至 Roma Ostiense，步行轉 Piramide 站 B 線往 Laurentina，再從 Gaurico 搭 762 到 Arcidiacono。估 €8 + €1.50／人，約 21:30–22:15 入住。若公車久候，末段改叫車，另計車費。",
-          "origin": "Fiumicino Aeroporto, FCO, Italy",
+          "transport": "預留 90–120 分鐘 · 估 €9.50／人",
+          "notes": "12/26 Santo Stefano 採假日班表，FL1 通常每 30 分一班。20:00 出發約 21:30–22:00 到店，等車久可能更晚。762 末班未核實，出發前查 ATAC，無接駁就從 Laurentina 叫車。",
+          "origin": "Fiumicino Aeroporto, Fiumicino, Italia",
           "map": "@italy",
           "mode": "transit",
           "url": "https://www.trenitalia.com/en/services/connections-to-and-from-rome-fiumicino-airport.html",
-          "via": "Roma Ostiense, Roma",
-          "id": "airportTrain"
+          "id": "airportTrain",
+          "steps": [
+            {
+              "title": "Fiumicino Aeroporto｜機場火車站",
+              "notes": "出關跟 Train／Treni，現場售票機或 Trenitalia App 買 FL1，毋須預訂。勿搭 Leonardo Express。",
+              "map": "Stazione ferroviaria Fiumicino Aeroporto, Fiumicino, Italia"
+            },
+            {
+              "title": "FL1 Regional Train｜區域火車",
+              "origin": "Stazione ferroviaria Fiumicino Aeroporto, Fiumicino, Italia",
+              "map": "Stazione ferroviaria Roma Ostiense, Italia",
+              "notes": "往 Roma／Fara Sabina，確認停 Roma Ostiense。約 31 分，估 €8。",
+              "url": "https://www.trenitalia.com/",
+              "mode": "transit",
+              "category": "交通"
+            },
+            {
+              "title": "Roma Ostiense → Piramide",
+              "origin": "Stazione ferroviaria Roma Ostiense, Italia",
+              "map": "Metro Piramide, Piazzale Ostiense, Roma, Italia",
+              "notes": "跟 Metro B 指標往 Piramide，地圖步行約 400 公尺／5 分，帶行李留 10 分。",
+              "url": "",
+              "mode": "walking",
+              "category": "交通"
+            },
+            {
+              "title": "Metro B｜地鐵藍線",
+              "origin": "Metro Piramide, Piazzale Ostiense, Roma, Italia",
+              "map": "Metro Laurentina, Roma, Italia",
+              "notes": "往 Laurentina 至終點，約 16 分。BIT €1.50 或感應付款。",
+              "url": "https://www.atac.roma.it/",
+              "mode": "transit",
+              "category": "交通"
+            },
+            {
+              "title": "Gaurico/Stazione Metro Laurentina｜站號 82148",
+              "notes": "沿 Via della Stazione Laurentina 步行約 140 公尺／2 分，找 82148 站牌，確認經 Gradi。",
+              "url": "",
+              "mode": "walking",
+              "category": "交通",
+              "source": "https://busmaps.com/en/italy/public_transit-stop-Gaurico-Stazione-Metro-Laurentina-6797367751788828399",
+              "origin": "Metro Laurentina, Roma, Italia",
+              "map": "Gaurico/Stazione Metro Laurentina, Roma, Italia"
+            },
+            {
+              "title": "Bus 762｜往 Arcidiacono/Giorgi",
+              "origin": "Gaurico/Stazione Metro Laurentina, Roma, Italia",
+              "map": "Arcidiacono/Giorgi, Via dell’Arcidiacono, Roma, Italia",
+              "notes": "車程約 13–16 分，上車再次感應。Arcidiacono/Maddalena 下一站下車，核對站號 74863。",
+              "url": "https://viaggiacon.atac.roma.it/?cercaLinee=1&lineCode=762&pathCode=762A",
+              "mode": "transit",
+              "category": "交通"
+            },
+            {
+              "title": "步行至飯店",
+              "origin": "Arcidiacono/Giorgi, Via dell’Arcidiacono, Roma, Italia",
+              "map": "@italy",
+              "notes": "沿 Via Riccardo Forster 步行約 350 公尺／4 分，拖行李預留 7 分。",
+              "url": "",
+              "mode": "walking",
+              "category": "交通"
+            }
+          ],
+          "info": "FL1 €8（另購，紙票按規定打票）＋ BIT €1.50 ＋ 762 有效轉乘 €0 ＝ €9.50／人。首次驗票後 100 分內可多次搭公車，地鐵限一次進站，逾時補票。每人一張卡，地鐵和公車都需感應，同一張卡也不要混用實體卡、iPhone、Apple Watch。"
         }
-      ]
+      ],
+      "coordinates": "41.821184,12.5081951"
     },
     "spain": {
-      "name": "",
-      "address": "",
+      "name": "Arcelon Hotel",
+      "address": "C/ de Mallorca, 661, Barcelona, Catalonia, 08027, Spain",
       "checkIn": "2027-01-04",
       "checkOut": "2027-01-08",
-      "routes": []
+      "routes": [
+        {
+          "title": "飯店 → Navas（L1）",
+          "origin": "@spain",
+          "map": "Metro Navas, Avinguda Meridiana, Barcelona, Spain",
+          "notes": "沿 Mallorca 往 Navas de Tolosa，轉向 Meridiana，步行約 400 公尺／6 分。附近另有 Navas de Tolosa – Clot 公車站，班次請查 TMB。",
+          "url": "https://www.tmb.cat/en/",
+          "mode": "walking",
+          "category": "交通"
+        },
+        {
+          "title": "BCN → Arcelon Hotel",
+          "origin": "Aeroport Josep Tarradellas Barcelona-El Prat, El Prat de Llobregat, Spain",
+          "map": "@spain",
+          "notes": "T1／T2 搭 L9 Sud 往 Zona Universitària，在 Torrassa 轉 L1 往 Fondo，Navas 下車步行。估 75–95 分，機場地鐵需適用票種，2027 票價待查。",
+          "url": "https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport",
+          "mode": "transit",
+          "category": "交通"
+        },
+        {
+          "title": "Arcelon Hotel → BCN",
+          "origin": "@spain",
+          "map": "Aeroport Josep Tarradellas Barcelona-El Prat, El Prat de Llobregat, Spain",
+          "notes": "步行至 Navas，L1 往 Hospital de Bellvitge 至 Torrassa，轉 L9 Sud 往 Aeroport T1，依航廈下車。預留 95 分交通及 2–3 小時報到，早班車不及改搭計程車。",
+          "url": "https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport",
+          "mode": "transit",
+          "category": "交通"
+        }
+      ],
+      "url": "https://arcelonhotel.com/en/",
+      "nights": 4,
+      "coordinates": "41.4145052,2.1896663"
     }
   },
   "days": [
     {
       "date": "2026-12-26",
-      "title": "抵達義大利",
+      "city": "羅馬",
+      "title": "抵達羅馬・入住",
+      "pace": "輕鬆",
+      "summary": "18:35 抵達 → Ostiense → Laurentina → 約 22:00 入住。晚餐視抵達時間彈性安排。",
       "activities": [
         {
           "time": "18:35",
@@ -82,690 +180,629 @@
           "notes": "入境、領取行李預留約 60–75 分鐘。",
           "estimate": 0,
           "category": "航班",
-          "map": "Fiumicino Airport"
+          "map": "Fiumicino Aeroporto, Fiumicino, Italia"
         },
         {
-          "time": "20:00 – 20:50",
-          "title": "FCO → 飯店",
-          "category": "交通",
-          "transport": "機場排班計程車 · 約 30–50 分鐘",
-          "notes": "城牆外按表計費，預留每車 €50–80，實收待確認。 出關後至正規排班區，排隊另計。若想省車資，可改搭下列火車方案。",
-          "origin": "Fiumicino Aeroporto, FCO, Italy",
-          "map": "@italy",
-          "mode": "driving",
-          "alternative": "airportTrain"
+          "time": "20:00 – 22:00",
+          "route": "airportTrain",
+          "alternative": "taxi",
+          "estimate": 9.5
         },
         {
-          "time": "21:00",
+          "time": "約 22:00",
           "title": "飯店入住",
           "category": "住宿",
           "transport": "依抵達時間辦理入住",
           "notes": "晚到請先確認晚餐供餐時間。",
           "map": "@italy"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
         }
-      ],
-      "city": "羅馬",
-      "pace": "輕鬆",
-      "summary": "抵達後直接入住，不安排需要預約的景點。"
+      ]
     },
     {
       "date": "2026-12-27",
-      "title": "羅馬歷史中心",
-      "activities": [
-        {
-          "time": "08:00",
-          "title": "飯店 → 納沃納廣場",
-          "category": "交通",
-          "transport": "762 → Metro B · 約85–115 分鐘",
-          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車，經 Via dei Fori Imperiali 步行約 30 分鐘。 單程估 €1.50／人。",
-          "origin": "@italy",
-          "map": "Piazza Navona, Roma",
-          "mode": "transit"
-        },
-        {
-          "time": "10:00 – 11:40",
-          "title": "Navona Square (Piazza Navona)｜納沃納廣場",
-          "transport": "抵達廣場後步行遊覽",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Piazza Navona, Roma"
-        },
-        {
-          "restaurant": "fortunata",
-          "time": "12:00 – 13:00",
-          "transport": "步行約 7–10 分鐘",
-          "notes": "11:40 從廣場南端出發。建議 12:50 前結帳，留時間走到甜點店。"
-        },
-        {
-          "restaurant": "romana",
-          "time": "13:00 – 13:20",
-          "transport": "步行約 6–9 分鐘",
-          "notes": "沿 Corso Vittorio Emanuele II 往東，吃完後往北走到萬神殿。"
-        },
-        {
-          "time": "13:35 – 14:15",
-          "title": "Pantheon｜萬神殿",
-          "transport": "步行約 8–12 分鐘",
-          "notes": "週日 10:30 彌撒，觀光入場依禮拜結束時間調整。全票 €7。",
-          "estimate": 7,
-          "url": "https://www.museiitaliani.it/",
-          "map": "Pantheon, Roma",
-          "mode": "walking",
-          "fromPrevious": true
-        },
-        {
-          "time": "14:35",
-          "title": "Trevi Fountain｜特雷維噴泉（許願池）",
-          "transport": "步行約 10–15 分鐘",
-          "notes": "廣場遠觀免費，近池區預留 €2。",
-          "estimate": 0,
-          "url": "",
-          "map": "Fontana di Trevi, Roma",
-          "mode": "walking",
-          "fromPrevious": true
-        },
-        {
-          "time": "15:30",
-          "title": "Spanish Steps & Via dei Condotti｜西班牙階梯與孔多蒂街",
-          "transport": "步行約 10–15 分鐘",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Piazza di Spagna, Roma",
-          "mode": "walking",
-          "fromPrevious": true
-        },
-        {
-          "time": "17:30",
-          "title": "西班牙廣場 → 飯店",
-          "category": "交通",
-          "transport": "Metro B → 762 · 約65–95 分鐘",
-          "notes": "Spagna 搭 A 線往 Anagnina 至 Termini，站內轉車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
-          "origin": "Piazza di Spagna, Roma",
-          "map": "@italy",
-          "mode": "transit"
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        }
-      ],
       "city": "羅馬",
+      "title": "古羅馬的競技場與廣場",
       "pace": "適中",
-      "summary": "納沃納廣場往南走到花市一帶午餐，再經冰淇淋店、萬神殿往東北走，最後到西班牙階梯。"
-    },
-    {
-      "date": "2026-12-28",
-      "title": "梵蒂岡",
-      "activities": [
-        {
-          "time": "06:40",
-          "title": "飯店 → 梵蒂岡博物館",
-          "category": "交通",
-          "transport": "762 → Metro B · 約85–110 分鐘",
-          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Termini 站內轉 A 線往 Battistini，Ottaviano 下車步行約 15 分鐘。若 07:10 仍未上車，改叫車。 單程估 €1.50／人。",
-          "origin": "@italy",
-          "map": "Ingresso Musei Vaticani, Viale Vaticano, Roma",
-          "mode": "transit"
-        },
-        {
-          "time": "09:00 – 11:55",
-          "title": "Vatican Museums & Sistine Chapel｜梵蒂岡博物館與西斯汀禮拜堂",
-          "transport": "由 Ottaviano 步行抵達入口",
-          "notes": "預約入場，參觀約 3 小時。11:55 前回到博物館出口。",
-          "estimate": 25,
-          "url": "https://tickets.museivaticani.va/",
-          "map": "Musei Vaticani, Viale Vaticano, Roma"
-        },
-        {
-          "restaurant": "pastasciutta",
-          "time": "12:15 – 13:00",
-          "transport": "步行約 12–18 分鐘",
-          "notes": "由博物館出口沿城牆往 Piazza del Risorgimento，轉入 Via delle Grazie。12:50 左右離店。"
-        },
-        {
-          "restaurant": "oldbridge",
-          "time": "13:00 – 13:20",
-          "transport": "步行約 6–10 分鐘",
-          "notes": "往北走回城牆旁的分店，再沿 Via di Porta Angelica 南下聖彼得廣場。"
-        },
-        {
-          "time": "13:40 – 15:50",
-          "title": "St. Peter’s Basilica｜聖彼得大教堂",
-          "transport": "步行約 12–18 分鐘",
-          "notes": "預計 13:40 到廣場安檢隊伍，實際入堂時間視排隊而定。若久候，順延聖天使堡和回程。",
-          "estimate": 0,
-          "url": "",
-          "map": "Basilica di San Pietro, Vatican City",
-          "mode": "walking",
-          "fromPrevious": true
-        },
-        {
-          "time": "16:10",
-          "title": "Castle & Bridge of the Holy Angel (Castel Sant’Angelo)｜聖天使堡外觀與聖天使橋",
-          "transport": "步行約 15–20 分鐘",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Castel Sant’Angelo, Roma",
-          "mode": "walking",
-          "fromPrevious": true
-        },
-        {
-          "time": "17:15",
-          "title": "聖天使堡 → 飯店",
-          "category": "交通",
-          "transport": "Metro B → 762 · 約85–115 分鐘",
-          "notes": "步行約 20 分鐘到 Lepanto，搭 A 線往 Anagnina 至 Termini 轉車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
-          "origin": "Castel Sant’Angelo, Roma",
-          "map": "@italy",
-          "mode": "transit"
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        }
-      ],
-      "city": "梵蒂岡",
-      "pace": "適中",
-      "summary": "參觀完博物館與西斯汀禮拜堂，從一般出口沿城牆步行去午餐。下午從聖彼得廣場排隊安檢。"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "佛羅倫斯一日遊",
-      "activities": [
-        {
-          "time": "06:00",
-          "title": "飯店 → Roma Termini",
-          "category": "交通",
-          "transport": "預約計程車 · 約 30–50 分鐘",
-          "notes": "每車估 €30–50，未預訂。預留至少 70 分鐘進站及候車。清晨 762 班距較長，若改搭公車轉 B 線，須先查首班能否趕上。",
-          "origin": "@italy",
-          "map": "Roma Termini, Roma",
-          "mode": "driving"
-        },
-        {
-          "time": "08:00",
-          "title": "Roma Termini → Firenze SMN",
-          "transport": "高鐵約90分鐘",
-          "notes": "高鐵來回預算，時間為目標班次，訂票後再核對。",
-          "estimate": 60,
-          "url": "https://www.italotreno.com/",
-          "origin": "Roma Termini, Roma",
-          "map": "Firenze Santa Maria Novella, Firenze",
-          "mode": "transit"
-        },
-        {
-          "time": "10:00",
-          "title": "Florence Cathedral & Signoria Square｜佛羅倫斯主教座堂與領主廣場",
-          "transport": "步行",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Duomo di Firenze"
-        },
-        {
-          "time": "13:00",
-          "title": "Uffizi Gallery｜烏菲茲美術館",
-          "transport": "步行",
-          "notes": "預約門票",
-          "estimate": 29,
-          "url": "https://www.uffizi.it/en/tickets",
-          "map": "Galleria degli Uffizi, Firenze"
-        },
-        {
-          "time": "15:45",
-          "title": "Old Bridge (Ponte Vecchio) & Michelangelo Square｜老橋與米開朗基羅廣場",
-          "transport": "步行約30分鐘至觀景台",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Ponte Vecchio, Firenze"
-        },
-        {
-          "time": "17:35",
-          "title": "返回 Firenze SMN",
-          "category": "交通",
-          "transport": "步行約 35–45 分鐘",
-          "notes": "預留找月台及候車時間，步行免費。",
-          "origin": "Piazzale Michelangelo, Firenze",
-          "map": "Firenze Santa Maria Novella, Firenze",
-          "mode": "walking"
-        },
-        {
-          "time": "19:00",
-          "title": "返回羅馬",
-          "transport": "高鐵約90分鐘",
-          "notes": "費用已列入去程。預估抵達 20:30，實際車次待確認。",
-          "estimate": 0,
-          "url": "",
-          "origin": "Firenze Santa Maria Novella, Firenze",
-          "map": "Roma Termini, Roma",
-          "mode": "transit"
-        },
-        {
-          "time": "20:50",
-          "title": "Roma Termini → 飯店",
-          "category": "交通",
-          "transport": "Metro B → 762 · 約60–100 分鐘",
-          "notes": "抵站後依即時班次轉乘。若 762 等候超過 25 分鐘，從 Laurentina 改叫車，另估 €12–25／車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
-          "origin": "Roma Termini, Roma",
-          "map": "@italy",
-          "mode": "transit"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        }
-      ],
-      "city": "佛羅倫斯",
-      "pace": "適中",
-      "summary": "預約清晨接送，08:00 高鐵為規劃時間。"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "古羅馬",
+      "summary": "07:35 出發 → 競技場 → 古羅馬廣場與山丘 → 約 17:00 回飯店。 晚餐自由安排。",
       "activities": [
         {
           "time": "07:35",
           "title": "飯店 → 競技場",
           "category": "交通",
           "transport": "762 → Metro B · 約 65–90 分鐘",
-          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 站下車，預留安檢時間。 單程估 €1.50／人。",
+          "notes": "步行至 Arcidiacono/Giorgi，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 站下車，預留安檢時間。 單程估 €1.50／人。",
           "origin": "@italy",
-          "map": "Colosseo, Roma",
+          "map": "Colosseo, Piazza del Colosseo, Roma, Italia",
           "mode": "transit"
         },
         {
-          "time": "09:30",
+          "id": "col",
           "title": "Colosseum｜羅馬競技場",
-          "transport": "地鐵 B 線 Colosseo",
-          "notes": "預約聯票",
+          "map": "Colosseo, Piazza del Colosseo, Roma, Italia",
+          "category": "★ 必去 · 古蹟",
+          "notes": "從拱廊望向競技場中央，可以看出觀眾席如何圍繞舞台分層。走到高處再往下看，地下通道的輪廓最清楚。",
+          "info": "冬季約 08:30–16:30，24h 聯票估 €18，須預約時段。一般票不含地下導覽。 競技場內限 75 分鐘。",
+          "url": "https://ticketing.colosseo.it/en/",
           "estimate": 18,
-          "url": "https://ticketing.colosseo.it/en",
-          "map": "Colosseum, 羅馬"
+          "time": "09:30 – 10:45",
+          "guide": "https://colosseo.it/en/opening-times-and-tickets/"
         },
         {
-          "time": "11:00",
-          "title": "Roman Forum & Palatine Hill｜古羅馬廣場與帕拉提諾山",
-          "transport": "步行",
-          "notes": "聯票涵蓋",
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "11:00 – 12:00"
+        },
+        {
+          "id": "forum",
+          "title": "Roman Forum & Palatine Hill｜古羅馬廣場與帕拉提尼山",
+          "map": "Largo della Salara Vecchia, Roma, Italia",
+          "category": "● 推薦 · 遺址",
+          "notes": "沿聖道穿過神殿立柱和凱旋門，再登上帕拉提尼山俯瞰廣場。石板路高低不平，腳累時可縮短登山段。",
+          "info": "同張聯票，勿重購。冬季約 16:30 關閉，先確認最後入場。",
+          "url": "https://colosseo.it/en/opening-times-and-tickets/",
           "estimate": 0,
-          "url": "",
-          "map": "Roman Forum, 羅馬"
+          "origin": "Colosseo, Piazza del Colosseo, Roma, Italia",
+          "mode": "walking",
+          "transport": "沿 Via dei Fori Imperiali 步行約 550 公尺至 Largo della Salara Vecchia，預留 15 分",
+          "time": "12:20 – 15:00",
+          "mapLabel": "入口地圖"
         },
         {
-          "time": "15:30",
-          "title": "Venice Square & Victor Emmanuel II Monument｜威尼斯廣場與維托里亞諾紀念堂",
-          "transport": "步行約15分鐘",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Piazza Venezia, Roma"
-        },
-        {
-          "time": "17:00",
-          "title": "威尼斯廣場 → 飯店",
+          "time": "15:15",
+          "title": "古羅馬廣場 → 飯店",
           "category": "交通",
           "transport": "Metro B → 762 · 約65–95 分鐘",
-          "notes": "步行約 20 分鐘至 Colosseo 站。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
-          "origin": "Piazza Venezia, Roma",
+          "notes": "步行至 Colosseo，B 線往 Laurentina，轉 762 經 Gradi 回飯店。",
+          "origin": "Largo della Salara Vecchia, Roma, Italia",
           "map": "@italy",
+          "mode": "transit"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-28",
+      "city": "梵蒂岡",
+      "title": "梵蒂岡的壁畫與穹頂",
+      "pace": "適中",
+      "summary": "06:40 出發 → 博物館 → 聖彼得廣場 → 約 18:30 回飯店。安檢久候可省略河岸。 晚餐自由安排。",
+      "activities": [
+        {
+          "time": "06:40",
+          "title": "飯店 → 梵蒂岡博物館",
+          "category": "交通",
+          "transport": "762 → Metro B · 約85–110 分鐘",
+          "notes": "步行至 Arcidiacono/Giorgi，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Termini 站內轉 A 線往 Battistini，Ottaviano 下車步行約 15 分鐘。若 07:00 仍未上車，改叫車。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Musei Vaticani, Viale Vaticano, Roma, Italia",
           "mode": "transit"
         },
         {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "id": "vat",
+          "title": "Vatican Museums & Sistine Chapel｜梵蒂岡博物館與西斯汀禮拜堂",
+          "map": "Musei Vaticani, Viale Vaticano, Roma, Italia",
+          "category": "★ 必去 · 博物館",
+          "notes": "從地圖長廊一路看向繪滿壁畫的天花板，最後留時間欣賞米開朗基羅的創世紀與最後審判。禮拜堂內禁止攝影。 請走 Viale Vaticano 的博物館入口。",
+          "info": "一般週一至六 08:00–20:00。建議預約，含訂位估 €25。",
+          "url": "https://tickets.museivaticani.va/",
+          "estimate": 25,
+          "time": "09:00 – 12:00",
+          "guide": "https://www.museivaticani.va/content/museivaticani/en/info/orari-musei-vaticani.html"
         },
         {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "12:10 – 13:10"
+        },
+        {
+          "id": "peter",
+          "title": "St. Peter’s Basilica｜聖彼得大教堂與廣場",
+          "map": "Piazza San Pietro, Città del Vaticano",
+          "category": "● 推薦 · 教堂",
+          "notes": "站在廣場中央觀察弧形柱廊環抱廣場的構圖。通過安檢後可欣賞大教堂的穹頂與聖殤雕像，肩膝需遮蓋。",
+          "info": "教堂一般入場免費，穹頂另計。午後禮儀與安檢時間待查，遇管制留在廣場。",
+          "url": "https://www.basilicasanpietro.va/",
+          "estimate": 0,
+          "origin": "Musei Vaticani, Viale Vaticano, Roma, Italia",
+          "mode": "walking",
+          "transport": "沿城牆步行約 20–25 分",
+          "time": "13:40 – 15:50",
+          "mapLabel": "廣場入口"
+        },
+        {
+          "time": "16:15",
+          "title": "聖彼得廣場 → 飯店",
+          "category": "交通",
+          "transport": "地鐵＋公車",
+          "notes": "步行約 20 分至 Ottaviano，A 線至 Termini 轉 B 線至 Laurentina，再搭 762。若順遊聖天使橋可改從 Lepanto 上車。",
+          "origin": "Piazza San Pietro, Città del Vaticano",
+          "map": "@italy",
+          "mode": "transit"
         }
       ],
+      "optional": {
+        "title": "Castel Sant’Angelo & Bridge｜聖天使堡外觀與聖天使橋",
+        "notes": "沿協和大道向河邊走約 15 分，從橋上拍攝城堡與天使雕像。",
+        "map": "Ponte Sant’Angelo, Roma, Italia",
+        "origin": "Piazza San Pietro, Città del Vaticano",
+        "mode": "walking",
+        "id": "castle",
+        "guide": "https://www.turismoroma.it/en/places/santangelo-castle",
+        "mapLabel": "橋上觀景"
+      }
+    },
+    {
+      "date": "2026-12-29",
       "city": "羅馬",
-      "pace": "適中",
-      "summary": "先到競技場，再步行逛古羅馬區。"
+      "title": "歷史中心・噴泉與廣場",
+      "pace": "輕鬆",
+      "summary": "08:30 出發 → 納沃納 → 萬神殿 → 許願池 → 西班牙階梯 → 約 18:00 回飯店。 晚餐自由安排。",
+      "activities": [
+        {
+          "time": "08:30",
+          "title": "飯店 → 納沃納廣場",
+          "category": "交通",
+          "transport": "762 → Metro B · 約85–115 分鐘",
+          "notes": "步行至 Arcidiacono/Giorgi，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車，經 Via dei Fori Imperiali 步行約 30 分鐘。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Piazza Navona, Roma, Italia",
+          "mode": "transit"
+        },
+        {
+          "id": "nav",
+          "title": "Piazza Navona｜納沃納廣場",
+          "map": "Piazza Navona, Roma, Italia",
+          "category": "● 推薦 · 廣場",
+          "notes": "狹長的廣場保留了古代競技場的輪廓。從南端慢慢往北走，觀察四河噴泉的人物、動物與背後教堂的曲面立面。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
+          "estimate": 0,
+          "guide": "https://www.turismoroma.it/en/places/navona-square",
+          "time": "10:30 – 11:15"
+        },
+        {
+          "id": "pan",
+          "title": "Pantheon｜萬神殿",
+          "map": "Pantheon, Piazza della Rotonda, Roma, Italia",
+          "category": "● 推薦 · 古蹟",
+          "notes": "走過花崗岩柱廊後抬頭看穹頂，中央圓孔是室內主要的天然光源。晴天可觀察光束如何沿著格狀天花板移動。",
+          "info": "一般 09:00–19:00，估 €7，建議預約，宗教活動優先。",
+          "url": "https://www.museiitaliani.it/",
+          "estimate": 7,
+          "origin": "Piazza Navona, Roma, Italia",
+          "mode": "walking",
+          "transport": "步行約 8 分",
+          "time": "11:40 – 12:25",
+          "guide": "https://www.turismoroma.it/en/places/pantheon"
+        },
+        {
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "12:30 – 13:45"
+        },
+        {
+          "id": "tre",
+          "title": "Trevi Fountain｜特雷維噴泉（許願池）",
+          "map": "Fontana di Trevi, Roma, Italia",
+          "category": "● 推薦 · 噴泉",
+          "notes": "水從宮殿立面下的岩石流入池中。先從廣場側面看整體雕塑，再看中央海神與兩匹姿態不同的海馬，避開池邊人潮。",
+          "info": "廣場遠觀免費，近池區另估 €2，時段待查。",
+          "estimate": 0,
+          "guide": "https://www.turismoroma.it/en/places/trevi-fountain",
+          "origin": "Pantheon, Piazza della Rotonda, Roma, Italia",
+          "mode": "walking",
+          "transport": "步行約 15 分",
+          "time": "14:05 – 14:40"
+        },
+        {
+          "id": "spa",
+          "title": "Spanish Steps｜西班牙階梯與廣場",
+          "map": "Piazza di Spagna, Roma, Italia",
+          "category": "● 推薦 · 街區",
+          "notes": "從破船噴泉往上拍攝階梯與雙塔教堂，再從高處回望孔多蒂街筆直的街景。適合慢慢逛街，請勿坐在階梯上。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
+          "estimate": 0,
+          "guide": "https://www.turismoroma.it/en/places/piazza-di-spagna",
+          "origin": "Fontana di Trevi, Roma, Italia",
+          "mode": "walking",
+          "transport": "步行約 15 分",
+          "time": "15:00 – 16:15"
+        },
+        {
+          "time": "16:20",
+          "title": "西班牙廣場 → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約65–95 分鐘",
+          "notes": "Spagna 搭 A 線往 Anagnina 至 Termini，站內轉車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono/Giorgi，步行回飯店。單程估 €1.50／人。",
+          "origin": "Piazza di Spagna, Roma, Italia",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "city": "龐貝",
+      "title": "Pompeii・古城一日遊",
+      "pace": "長途",
+      "summary": "05:40 出發 → 拿坡里轉車 → 龐貝 → 約 21:00 回羅馬飯店。以下為目標時間，未出票，車資均為估算。 建議備妥早餐，晚餐可帶上回程列車。",
+      "activities": [
+        {
+          "time": "05:40 – 06:30",
+          "title": "飯店 → Roma Termini",
+          "category": "交通",
+          "transport": "建議預約計程車 · 30–50 分",
+          "notes": "每車估 €30–50，未預訂。預留至少 60 分鐘進站及候車。清晨 762 班距較長，若改搭公車轉 B 線，須先查首班能否趕上。",
+          "origin": "@italy",
+          "map": "Roma Termini, Roma, Italia",
+          "mode": "driving"
+        },
+        {
+          "title": "Roma Termini → Napoli Centrale",
+          "origin": "Roma Termini, Roma, Italia",
+          "map": "Napoli Centrale, Napoli, Italia",
+          "notes": "Trenitalia Frecciarossa 約 70–80 分。建議預購，來回估 €60 起。下樓依 Circumvesuviana 指標轉車，留 40 分。",
+          "url": "https://www.trenitalia.com/",
+          "mode": "transit",
+          "category": "交通",
+          "estimate": 60,
+          "transport": "高鐵",
+          "time": "07:30 – 08:45"
+        },
+        {
+          "title": "Napoli Piazza Garibaldi → Pompei Scavi",
+          "origin": "Napoli Piazza Garibaldi Circumvesuviana, Napoli, Italia",
+          "map": "Pompei Scavi Villa dei Misteri, Pompei, Italia",
+          "notes": "EAV Circumvesuviana 往 Sorrento，約 35–45 分，來回估 €8。普通車現場購票。勿搭到 Pompei 市區站。",
+          "url": "https://www.eavsrl.it/",
+          "mode": "transit",
+          "category": "交通",
+          "estimate": 8,
+          "time": "09:25 – 10:10"
+        },
+        {
+          "id": "pom",
+          "title": "Pompeii Archaeological Park｜龐貝古城",
+          "map": "Porta Marina, Via Villa dei Misteri, Pompei, Italia",
+          "category": "★ 必去 · 考古園區",
+          "notes": "從 Porta Marina 海門進入，依序看阿波羅神廟、廣場、牧神之家和大劇場。中午在指定休息區用餐，有餘力再往東看圓形競技場，最後折返海門。",
+          "info": "冬季通常 09:00–17:00，15:30 截止入場。建議預訂上午實名票，Express €20 限古城單次入場，神秘別墅需 Plus €25。單棟開放依當日入口公告。",
+          "url": "https://pompeiisites.org/en/visiting-info/timetables-and-tickets/",
+          "estimate": 20,
+          "origin": "Pompei Scavi Villa dei Misteri, Pompei, Italia",
+          "mode": "walking",
+          "transport": "車站至海門售票處約 74 公尺，預留 5 分",
+          "time": "10:30 – 15:15",
+          "guide": "https://pompeiisites.org/en/visiting-info/how-to-get-there/",
+          "mapLabel": "海門售票處"
+        },
+        {
+          "title": "海門 → Pompei Scavi Villa dei Misteri",
+          "origin": "Porta Marina, Via Villa dei Misteri, Pompei, Italia",
+          "map": "Pompei Scavi Villa dei Misteri, Pompei, Italia",
+          "notes": "步行約 5–10 分，留 20 分候車。",
+          "mode": "walking",
+          "category": "交通",
+          "time": "15:20"
+        },
+        {
+          "title": "Pompei Scavi → Napoli Piazza Garibaldi",
+          "origin": "Pompei Scavi Villa dei Misteri, Pompei, Italia",
+          "map": "Napoli Piazza Garibaldi Circumvesuviana, Napoli, Italia",
+          "notes": "EAV 普通車往 Napoli，約 40 分。已估來回費用，回程票可現購。上樓至 Centrale 留至少 45 分。",
+          "url": "https://www.eavsrl.it/",
+          "mode": "transit",
+          "category": "交通",
+          "time": "15:50 – 16:35"
+        },
+        {
+          "title": "Napoli Centrale → Roma Termini",
+          "origin": "Napoli Centrale, Napoli, Italia",
+          "map": "Roma Termini, Roma, Italia",
+          "notes": "Trenitalia Frecciarossa 約 75 分，建議提前訂可改票車次。已估來回費用。",
+          "url": "https://www.trenitalia.com/",
+          "mode": "transit",
+          "category": "交通",
+          "transport": "高鐵",
+          "time": "17:40 – 18:55"
+        },
+        {
+          "time": "19:15",
+          "title": "Roma Termini → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約60–100 分鐘",
+          "notes": "抵站後依即時班次轉乘。若 762 等候超過 25 分鐘，從 Laurentina 改叫車，另估 €12–25／車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono/Giorgi，步行回飯店。單程估 €1.50／人。",
+          "origin": "Roma Termini, Roma, Italia",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ]
     },
     {
       "date": "2026-12-31",
-      "title": "公園與跨年",
+      "city": "佛羅倫斯・比薩",
+      "title": "托斯卡尼雙城・跨年日",
+      "pace": "長途",
+      "summary": "05:40 出發 → 佛羅倫斯 → 比薩 → 佛羅倫斯轉車 → 約 21:40 回飯店。目標車次及價格待核。先鎖定回程，再買去程。 建議備妥早餐，晚餐可帶上回程列車。",
+      "activities": [
+        {
+          "time": "05:40 – 06:30",
+          "title": "飯店 → Roma Termini",
+          "category": "交通",
+          "transport": "建議預約計程車 · 30–50 分",
+          "notes": "每車估 €30–50，未預訂。預留至少 40 分鐘進站及候車。清晨 762 班距較長，若改搭公車轉 B 線，須先查首班能否趕上。",
+          "origin": "@italy",
+          "map": "Roma Termini, Roma, Italia",
+          "mode": "driving"
+        },
+        {
+          "title": "Roma Termini → Firenze Santa Maria Novella",
+          "origin": "Roma Termini, Roma, Italia",
+          "map": "Firenze Santa Maria Novella, Firenze, Italia",
+          "notes": "Trenitalia Frecciarossa 約 95 分，來回估 €60 起，建議預購。出站留 15 分辨識方向。",
+          "url": "https://www.trenitalia.com/",
+          "mode": "transit",
+          "category": "交通",
+          "transport": "高鐵",
+          "estimate": 60,
+          "time": "07:10 – 08:45"
+        },
+        {
+          "id": "duomo",
+          "title": "Florence Cathedral｜聖母百花大教堂",
+          "map": "Piazza del Duomo, Firenze, Italia",
+          "category": "★ 必去 · 建築",
+          "notes": "沿廣場繞行一圈，從洗禮堂前看教堂彩色大理石立面，再走到側面拍攝紅瓦穹頂和喬托鐘樓。這段只看外觀。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
+          "url": "https://duomo.firenze.it/en/home",
+          "estimate": 0,
+          "origin": "Firenze Santa Maria Novella, Firenze, Italia",
+          "mode": "walking",
+          "transport": "步行約 15 分",
+          "time": "09:10 – 10:05",
+          "mapLabel": "廣場地圖"
+        },
+        {
+          "id": "bridge",
+          "title": "Piazza della Signoria & Ponte Vecchio｜領主廣場與老橋",
+          "map": "Ponte Vecchio, Firenze, Italia",
+          "category": "● 推薦 · 街區",
+          "notes": "從舊宮前的露天雕塑走向阿諾河，沿河岸拍攝老橋上懸出的彩色店屋。走到橋中央的開口，可回望兩岸建築。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
+          "estimate": 0,
+          "guide": "https://www.feelflorence.it/en",
+          "origin": "Piazza del Duomo, Firenze, Italia",
+          "mode": "walking",
+          "transport": "步行約 10 分到廣場，再 5 分到橋",
+          "time": "10:20 – 11:15",
+          "via": "Piazza della Signoria, Firenze, Italia",
+          "firstMode": "walking",
+          "mapLabel": "老橋"
+        },
+        {
+          "title": "老橋 → Firenze SMN",
+          "origin": "Ponte Vecchio, Firenze, Italia",
+          "map": "Firenze Santa Maria Novella, Firenze, Italia",
+          "notes": "步行約 20 分。站旁午餐，提前 15 分找月台。",
+          "mode": "walking",
+          "category": "交通",
+          "time": "11:15"
+        },
+        {
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "11:40 – 12:20"
+        },
+        {
+          "title": "Firenze SMN → Pisa Centrale",
+          "origin": "Firenze Santa Maria Novella, Firenze, Italia",
+          "map": "Pisa Centrale, Pisa, Italia",
+          "notes": "Trenitalia Regionale 快車約 60–80 分，來回估 €20–24。可當日買，紙票依規定驗票。",
+          "url": "https://www.trenitalia.com/",
+          "mode": "transit",
+          "category": "交通",
+          "estimate": 22,
+          "time": "12:40 – 13:45"
+        },
+        {
+          "id": "pisa",
+          "title": "Leaning Tower of Pisa｜比薩斜塔與奇蹟廣場",
+          "map": "Torre di Pisa, Piazza del Duomo, Pisa, Italia",
+          "category": "★ 必去 · 建築群",
+          "notes": "從草坪側面觀察鐘樓的傾角，把洗禮堂和主教座堂一起拍入畫面。沿廣場換幾個角度，能看出不同建築之間的比例。",
+          "info": "廣場外觀免費，免預約。跨年不排登塔，若誤點縮短停留，優先保留回程。",
+          "url": "https://www.opapisa.it/en/",
+          "estimate": 0,
+          "origin": "Pisa Centrale, Pisa, Italia",
+          "mode": "walking",
+          "transport": "步行 1.7 公里／24 分，經 Via Roma。經 Corso Italia 約 2 公里／28 分。",
+          "time": "14:20 – 15:40"
+        },
+        {
+          "title": "斜塔 → Pisa Centrale",
+          "origin": "Torre di Pisa, Piazza del Duomo, Pisa, Italia",
+          "map": "Pisa Centrale, Pisa, Italia",
+          "notes": "原路步行約 30 分，預留 20 分候車。",
+          "mode": "walking",
+          "category": "交通",
+          "time": "15:40 – 16:15"
+        },
+        {
+          "title": "Pisa Centrale → Firenze SMN",
+          "origin": "Pisa Centrale, Pisa, Italia",
+          "map": "Firenze Santa Maria Novella, Firenze, Italia",
+          "notes": "Trenitalia Regionale 約 60–80 分，可當日購票，費用已列。留約 65 分轉乘及簡餐，避開末班。",
+          "url": "https://www.trenitalia.com/",
+          "mode": "transit",
+          "category": "交通",
+          "time": "16:40 – 17:55"
+        },
+        {
+          "title": "Firenze SMN → Roma Termini",
+          "origin": "Firenze Santa Maria Novella, Firenze, Italia",
+          "map": "Roma Termini, Roma, Italia",
+          "notes": "Trenitalia Frecciarossa 約 95 分，提前預購，已估來回。跨年公車可能提早收班，抵站若無 762 直接叫車。",
+          "url": "https://www.trenitalia.com/",
+          "mode": "transit",
+          "category": "交通",
+          "transport": "高鐵",
+          "time": "19:00 – 20:35"
+        },
+        {
+          "time": "20:50",
+          "title": "Roma Termini → 飯店・跨年備車",
+          "category": "交通",
+          "transport": "計程車約 30–50 分",
+          "notes": "跨年 762 未列入延駛，建議從 Termini 直接搭計程車，估 €30–50／車。若確認仍有接駁才搭 B 至 Laurentina。",
+          "origin": "Roma Termini, Roma, Italia",
+          "map": "@italy",
+          "mode": "driving"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-01",
+      "city": "羅馬",
+      "title": "元旦・台伯河兩岸",
+      "pace": "輕鬆",
+      "summary": "09:15 出發 → 鮮花廣場 → 西斯托橋 → 特拉斯提弗列 → 約 17:30 回飯店。 晚餐自由安排。",
+      "activities": [
+        {
+          "time": "09:15",
+          "title": "飯店 → 鮮花廣場",
+          "category": "交通",
+          "transport": "762 → Metro B · 約85–120 分鐘",
+          "notes": "步行至 Arcidiacono/Giorgi，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車，步行約 30 分鐘至廣場。假日久候可順延。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Campo de’ Fiori, Roma, Italia",
+          "mode": "transit"
+        },
+        {
+          "id": "campo",
+          "title": "Campo de’ Fiori & Ponte Sisto｜鮮花廣場與西斯托橋",
+          "map": "Campo de’ Fiori, Roma, Italia",
+          "category": "● 推薦 · 廣場",
+          "notes": "從布魯諾雕像旁的小巷往台伯河走，在西斯托橋上看河道與兩岸樹影。元旦以街景為主，不預設市集有開。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
+          "estimate": 0,
+          "guide": "https://www.turismoroma.it/en/places/campo-de%E2%80%99-fiori",
+          "time": "11:15 – 12:00"
+        },
+        {
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "12:10 – 13:30"
+        },
+        {
+          "id": "trast",
+          "title": "Trastevere｜特拉斯提弗列",
+          "map": "Piazza di Santa Maria in Trastevere, Roma, Italia",
+          "category": "● 推薦 · 街區",
+          "notes": "沿河對岸的石板小巷走到聖母大殿前的廣場。抬頭看立面上的金色鑲嵌畫，再到周邊巷弄欣賞暖色老房子。",
+          "info": "廣場免費，遇元旦彌撒只看外觀。",
+          "estimate": 0,
+          "guide": "https://www.turismoroma.it/en/places/basilica-santa-maria-trastevere",
+          "origin": "Campo de’ Fiori, Roma, Italia",
+          "mode": "walking",
+          "transport": "經西斯托橋步行約 20 分",
+          "time": "14:00 – 15:40"
+        },
+        {
+          "time": "15:45",
+          "title": "街區 → 飯店",
+          "category": "交通",
+          "transport": "步行接公車 H、B 線、762",
+          "notes": "步行至 Viale di Trastevere 搭 H 往 Termini，轉 B 至 Laurentina 接 762。超過 100 分補票。",
+          "origin": "Piazza di Santa Maria in Trastevere, Roma, Italia",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "city": "羅馬",
+      "title": "平丘花園與人民廣場",
+      "pace": "輕鬆",
+      "summary": "08:30 出發 → 平丘 → 人民廣場與科爾索大道 → 約 17:30 回飯店。 晚餐自由安排。",
       "activities": [
         {
           "time": "08:30",
           "title": "飯店 → Pincio",
           "category": "交通",
           "transport": "762 → Metro B · 約80–110 分鐘",
-          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Termini 轉 A 線往 Battistini，Flaminio 下車步行約 15 分鐘上坡。 單程估 €1.50／人。",
+          "notes": "步行至 Arcidiacono/Giorgi，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Termini 轉 A 線往 Battistini，Flaminio 下車步行約 15 分鐘上坡。 單程估 €1.50／人。",
           "origin": "@italy",
-          "map": "Terrazza del Pincio, Roma",
+          "map": "Terrazza del Pincio, Roma, Italia",
           "mode": "transit"
         },
         {
-          "time": "10:30",
-          "title": "Villa Borghese Gardens & Pincian Hill｜波格賽公園與平丘",
-          "transport": "步行",
-          "notes": "",
+          "id": "pinc",
+          "title": "Villa Borghese & Pincian Terrace｜博爾蓋塞公園與平丘",
+          "map": "Terrazza del Pincio, Roma, Italia",
+          "category": "● 推薦 · 公園",
+          "notes": "沿公園西側林蔭步道走向平丘露台，從上方看人民廣場的橢圓形輪廓，晴天還能辨認遠處聖彼得大教堂的穹頂。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
           "estimate": 0,
-          "url": "",
-          "map": "Terrazza del Pincio, Roma"
+          "guide": "https://www.turismoroma.it/en/places/pincio-terrace-and-promenade",
+          "time": "10:30 – 12:00",
+          "mapLabel": "平丘觀景台"
         },
         {
-          "time": "13:30",
-          "title": "People’s Square & Via del Corso｜人民廣場與科爾索街",
-          "transport": "步行",
-          "notes": "",
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "12:15 – 13:30"
+        },
+        {
+          "id": "pop",
+          "title": "Piazza del Popolo｜人民廣場與科爾索大道",
+          "map": "Piazza del Popolo, Roma, Italia",
+          "category": "● 推薦 · 廣場",
+          "notes": "從方尖碑旁觀察雙子教堂，看三條街如何從廣場向南展開。可沿科爾索大道逛街，累了就折回北側城門搭地鐵。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
           "estimate": 0,
-          "url": "",
-          "map": "Piazza del Popolo, 羅馬"
+          "guide": "https://turismoroma.it/en/node/1517",
+          "origin": "Terrazza del Pincio, Roma, Italia",
+          "mode": "walking",
+          "transport": "下坡約 10 分",
+          "time": "13:40 – 15:40"
         },
         {
-          "time": "18:30",
-          "title": "人民廣場 → 跨年會場",
-          "category": "交通",
-          "transport": "Metro A → B · 約 40–65 分鐘",
-          "notes": "Flaminio 搭 A 線往 Anagnina 至 Termini，轉 B 線往 Laurentina 至 Circo Massimo。若封站，在 Colosseo 下車依管制步行。估 €1.50／人。",
-          "origin": "Piazza del Popolo, Roma",
-          "map": "Circo Massimo, Roma",
-          "mode": "transit"
-        },
-        {
-          "time": "21:00",
-          "title": "Circus Maximus New Year’s Eve Concert｜大競技場跨年音樂會（選擇性）",
-          "transport": "Circo Massimo",
-          "notes": "依現場管制進場，先與司機約好管制區外的集合點。",
-          "estimate": 0,
-          "url": "https://www.turismoroma.it/it/node/181237",
-          "map": "Circo Massimo, Roma"
-        },
-        {
-          "time": "翌日 00:30",
-          "title": "跨年會場 → 飯店",
-          "category": "交通",
-          "transport": "預約計程車 · 約 30–60 分鐘",
-          "notes": "散場步行與等車另計，估 €35–65／車。地鐵末班 02:30 從端點發車，762 未延駛。若叫不到車，確認車站開放後搭 B 線至 Laurentina（€1.50／人），末段先確認有車接送，另估 €15–30／車。",
-          "origin": "Circo Massimo, Roma",
+          "title": "Flaminio → 飯店",
+          "origin": "Piazza del Popolo, Roma, Italia",
           "map": "@italy",
-          "mode": "driving"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "notes": "A 線往 Anagnina 到 Termini 轉 B 至 Laurentina，再搭 762。",
+          "mode": "transit",
+          "category": "交通",
+          "time": "16:00"
         }
-      ],
-      "city": "羅馬",
-      "pace": "輕鬆",
-      "summary": "一般公車最晚 21:00 從端點發車，跨年後另約接送。"
-    },
-    {
-      "date": "2027-01-01",
-      "title": "Trastevere 慢遊",
-      "activities": [
-        {
-          "time": "09:00",
-          "title": "飯店 → 鮮花廣場",
-          "category": "交通",
-          "transport": "762 → Metro B · 約85–120 分鐘",
-          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車，步行約 30 分鐘至廣場。假日久候可順延。 單程估 €1.50／人。",
-          "origin": "@italy",
-          "map": "Campo de’ Fiori, Roma",
-          "mode": "transit"
-        },
-        {
-          "time": "11:00",
-          "title": "Campo de’ Fiori Square & Sisto Bridge｜鮮花廣場與西斯托橋",
-          "transport": "步行",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Campo de’ Fiori, Roma"
-        },
-        {
-          "time": "13:00",
-          "title": "Trastevere & Basilica of Santa Maria in Trastevere｜特拉斯提弗列區與聖母大殿",
-          "transport": "步行",
-          "notes": "元旦彌撒與開放時段待確認，遇禮拜改逛教堂前廣場。",
-          "estimate": 0,
-          "url": "",
-          "map": "Basilica di Santa Maria in Trastevere, Roma"
-        },
-        {
-          "time": "15:30",
-          "title": "Janiculum Hill｜賈尼科洛山",
-          "transport": "步行約25分鐘",
-          "notes": "元旦以戶外景點為主",
-          "estimate": 0,
-          "url": "",
-          "map": "Piazzale Giuseppe Garibaldi, Gianicolo, Roma"
-        },
-        {
-          "time": "16:30",
-          "title": "賈尼科洛山 → 飯店",
-          "category": "交通",
-          "transport": "Metro B → 762 · 約100–145 分鐘",
-          "notes": "下坡步行約 30 分鐘至 Viale di Trastevere，搭 H 往 Termini 至終點，轉地鐵。若超過 100 分鐘須補票。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
-          "origin": "Piazzale Giuseppe Garibaldi, Gianicolo, Roma",
-          "map": "@italy",
-          "mode": "transit"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        }
-      ],
-      "city": "羅馬",
-      "pace": "輕鬆",
-      "summary": "元旦 08:00–23:30 採假日時刻。以戶外散步為主，市集與店家可能休息。"
-    },
-    {
-      "date": "2027-01-02",
-      "title": "龐貝與拿坡里",
-      "activities": [
-        {
-          "time": "05:30",
-          "title": "飯店 → Roma Termini",
-          "category": "交通",
-          "transport": "預約計程車 · 約 30–50 分鐘",
-          "notes": "每車估 €30–50，未預訂。預留至少 70 分鐘進站及候車。清晨 762 班距較長，若改搭公車轉 B 線，須先查首班能否趕上。",
-          "origin": "@italy",
-          "map": "Roma Termini, Roma",
-          "mode": "driving"
-        },
-        {
-          "time": "07:30",
-          "title": "Roma → Napoli Centrale",
-          "transport": "高鐵約75分鐘",
-          "notes": "高鐵來回預算，時間為目標班次，訂票後再核對。",
-          "estimate": 60,
-          "url": "https://www.trenitalia.com/",
-          "origin": "Roma Termini, Roma",
-          "map": "Napoli Centrale, Napoli",
-          "mode": "transit"
-        },
-        {
-          "time": "09:25",
-          "title": "Napoli → Pompei Scavi",
-          "transport": "Circumvesuviana 約40分鐘",
-          "notes": "從 Centrale 下樓到 Piazza Garibaldi，搭 EAV 往 Sorrento，來回預算，班次待核對。",
-          "estimate": 8,
-          "url": "",
-          "origin": "Napoli Piazza Garibaldi, EAV",
-          "map": "Pompei Scavi - Villa dei Misteri",
-          "mode": "transit"
-        },
-        {
-          "time": "10:30",
-          "title": "Pompeii Archaeological Park｜龐貝考古遺址",
-          "transport": "步行",
-          "notes": "票價待確認",
-          "estimate": 25,
-          "url": "https://pompeiisites.org/en/buy-tickets/",
-          "map": "Porta Marina, Pompei"
-        },
-        {
-          "time": "13:45",
-          "title": "龐貝 → 拿坡里",
-          "category": "交通",
-          "transport": "步行 + Circumvesuviana 約 60–90 分鐘",
-          "notes": "Pompei Scavi 搭往 Napoli 方向至 Piazza Garibaldi，費用已列入去程。",
-          "origin": "Pompei Scavi - Villa dei Misteri",
-          "map": "Napoli Piazza Garibaldi",
-          "mode": "transit"
-        },
-        {
-          "time": "15:45",
-          "title": "Naples Historic Centre & Pizza｜拿坡里老城與披薩",
-          "transport": "步行約 25 分鐘",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "Via San Gregorio Armeno, Napoli"
-        },
-        {
-          "time": "18:45",
-          "title": "返回 Napoli Centrale",
-          "category": "交通",
-          "transport": "步行約 20–30 分鐘",
-          "notes": "預留找月台及候車時間，步行免費。",
-          "origin": "Via San Gregorio Armeno, Napoli",
-          "map": "Napoli Centrale, Napoli",
-          "mode": "walking"
-        },
-        {
-          "time": "20:00",
-          "title": "返回羅馬",
-          "transport": "高鐵約75分鐘",
-          "notes": "費用已列入去程。預估抵達 21:15，實際車次待確認。",
-          "estimate": 0,
-          "url": "",
-          "origin": "Napoli Centrale, Napoli",
-          "map": "Roma Termini, Roma",
-          "mode": "transit"
-        },
-        {
-          "time": "21:45",
-          "title": "Roma Termini → 飯店",
-          "category": "交通",
-          "transport": "Metro B → 762 · 約60–100 分鐘",
-          "notes": "抵站後依即時班次轉乘。若 762 等候超過 25 分鐘，從 Laurentina 改叫車，另估 €12–25／車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
-          "origin": "Roma Termini, Roma",
-          "map": "@italy",
-          "mode": "transit"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        }
-      ],
-      "city": "龐貝・拿坡里",
-      "pace": "適中",
-      "summary": "07:30 高鐵為規劃時間，抵達拿坡里後預留 40 分鐘轉車。"
+      ]
     },
     {
       "date": "2027-01-03",
-      "title": "羅馬彈性日",
+      "city": "羅馬",
+      "title": "整理行李・自由休息",
+      "pace": "輕鬆",
+      "summary": "不設出發時間。飯店附近自由活動、用餐，提早休息。",
       "activities": [
         {
-          "time": "08:00",
-          "title": "飯店 → 市區補遊",
-          "category": "交通",
-          "transport": "762 → Metro B · 約70–95 分鐘",
-          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車。 單程估 €1.50／人。",
-          "origin": "@italy",
-          "map": "Colosseo, Roma",
-          "mode": "transit"
-        },
-        {
-          "time": "10:00",
-          "title": "Free Museum Sunday or City Walk｜免費博物館日或市區補遊",
-          "transport": "步行／地鐵",
-          "notes": "暫以 Colosseo 周邊為集合點，首週日免費政策、名額及開放時間待確認。",
-          "estimate": 0,
-          "url": "",
-          "map": "Colosseo, Roma"
-        },
-        {
-          "time": "16:00",
-          "title": "Colosseo → 飯店",
-          "category": "交通",
-          "transport": "Metro B → 762 · 約65–95 分鐘",
-          "notes": "回 Colosseo 站。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。 回房整理行李並再次確認明早接車。",
-          "origin": "Colosseo, Roma",
-          "map": "@italy",
-          "mode": "transit"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "title": "確認隔日清晨接送",
+          "notes": "確認 04:00 車輛、航廈與備援電話。早餐提前準備，03:40 退房。",
+          "category": "行前準備",
+          "time": "傍晚"
         }
-      ],
-      "city": "羅馬",
-      "pace": "輕鬆",
-      "summary": "下午提早回飯店，準備隔天清晨退房。"
+      ]
     },
     {
       "date": "2027-01-04",
-      "title": "飛往巴塞隆納・哥德區",
+      "city": "巴塞隆納",
+      "title": "飛往巴塞隆納・舊城散步",
+      "pace": "輕鬆",
+      "summary": "04:00 離開羅馬飯店 → 09:15 抵達 BCN → 寄放行李 → 舊城 → 約 18:00 回飯店。 晚餐自由安排。",
       "activities": [
         {
           "time": "04:00 – 04:50",
@@ -774,7 +811,7 @@
           "transport": "預約計程車 · 約 30–50 分鐘",
           "notes": "03:40 退房，前晚請櫃台確認車輛、航廈及備援電話。預計起飛前至少 2 小時 35 分抵達，依航空公司要求提前。城牆外按表計費，預留每車 €50–80，實收待確認。",
           "origin": "@italy",
-          "map": "Fiumicino Aeroporto, FCO, Italy",
+          "map": "Fiumicino Aeroporto, Fiumicino, Italia",
           "mode": "driving"
         },
         {
@@ -783,319 +820,943 @@
           "transport": "航班",
           "notes": "09:15 抵達",
           "estimate": 0,
-          "url": ""
+          "map": "Aeroport Josep Tarradellas Barcelona-El Prat, El Prat de Llobregat, Spain"
         },
         {
-          "time": "10:30",
-          "title": "BCN → 市區飯店",
-          "transport": "Aerobús 約35–45分鐘",
-          "notes": "寄放行李；依航廈搭 A1/A2",
-          "estimate": 8,
-          "url": "https://aerobusbarcelona.es/"
+          "title": "BCN → Arcelon Hotel",
+          "origin": "Aeroport Josep Tarradellas Barcelona-El Prat, El Prat de Llobregat, Spain",
+          "map": "@spain",
+          "notes": "T1／T2 搭 L9 Sud 往 Zona Universitària，在 Torrassa 轉 L1 往 Fondo，Navas 下車步行。估 75–95 分，機場地鐵需適用票種，2027 票價待查。",
+          "url": "https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport",
+          "mode": "transit",
+          "category": "交通",
+          "time": "10:30 – 12:05"
         },
         {
-          "time": "13:30",
-          "title": "La Rambla & Boqueria Market｜蘭布拉大道與波蓋利亞市場",
-          "transport": "步行",
-          "notes": "午餐店家待安排，確認市場營業。",
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "12:15 – 13:45"
+        },
+        {
+          "title": "飯店 → Catalunya",
+          "origin": "@spain",
+          "map": "Plaça de Catalunya, Barcelona, Spain",
+          "notes": "步行至 Navas，L1 往 Hospital de Bellvitge 至 Catalunya，步行入舊城。",
+          "mode": "transit",
+          "category": "交通",
+          "time": "14:00"
+        },
+        {
+          "id": "got",
+          "title": "Gothic Quarter｜哥德區與巴塞隆納主教座堂",
+          "map": "Catedral de Barcelona, Barcelona, Spain",
+          "category": "● 推薦 · 街區",
+          "notes": "從主教座堂前廣場看尖塔與哥德式窗飾，再走向主教街尋找跨街石橋。狹巷轉角常有小廣場，適合慢慢散步。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
           "estimate": 0,
-          "url": "",
-          "map": "La Rambla, 巴塞隆納"
+          "guide": "https://www.barcelonaturisme.com/wv3/ent/page/5201/cathedral.html",
+          "origin": "Plaça de Catalunya, Barcelona, Spain",
+          "mode": "walking",
+          "transport": "步行約 10 分",
+          "time": "14:45 – 15:40"
         },
         {
-          "time": "15:00",
-          "title": "Gothic Quarter, Barcelona Cathedral & Royal Square｜哥德區、巴塞隆納主教座堂與皇家廣場",
-          "transport": "步行約10–20分鐘",
-          "notes": "教堂外觀免費，內部另購票",
+          "id": "ram",
+          "title": "La Rambla & La Boqueria｜蘭布拉大道與波蓋利亞市場",
+          "map": "Mercat de la Boqueria, Barcelona, Spain",
+          "category": "● 推薦 · 街區",
+          "notes": "沿林蔭大道看街頭花攤與馬賽克地面，再從彩色入口走進市場。市場若休息，可直接沿大道往加泰隆尼亞廣場散步。",
+          "info": "街道免費，市場通常週一至六白天營業，節日時段待查。",
+          "url": "https://www.boqueria.barcelona/",
           "estimate": 0,
-          "url": "",
-          "map": "Barri Gòtic, 巴塞隆納"
+          "origin": "Catedral de Barcelona, Barcelona, Spain",
+          "mode": "walking",
+          "transport": "步行約 15 分",
+          "time": "16:00 – 17:00"
         },
         {
-          "time": "17:00",
-          "title": "El Born & Basilica of Saint Mary of the Sea｜波恩區與海洋聖母聖殿",
-          "transport": "步行約15分鐘",
-          "notes": "",
-          "estimate": 0,
-          "url": "",
-          "map": "El Born, 巴塞隆納"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "title": "返回 Arcelon Hotel",
+          "origin": "Mercat de la Boqueria, Barcelona, Spain",
+          "map": "@spain",
+          "notes": "步行至 Catalunya，L1 往 Fondo 至 Navas，再步行回飯店。 ",
+          "mode": "transit",
+          "category": "交通",
+          "time": "17:10"
         }
-      ],
-      "city": "巴塞隆納",
-      "pace": "輕鬆",
-      "summary": "依當日交通及開放時間彈性調整。"
+      ]
     },
     {
       "date": "2027-01-05",
-      "title": "高第建築與三王節遊行",
+      "city": "巴塞隆納",
+      "title": "高第・聖家堂與奎爾公園",
+      "pace": "適中",
+      "summary": "08:30 出發 → 聖家堂 → 聖保羅醫院 → 奎爾公園 → 約 17:45 到店。1/5 遊行路線待公告，避開封路。 晚餐自由安排。",
       "activities": [
         {
-          "time": "09:30",
-          "title": "Sagrada Família Basilica｜聖家堂",
-          "transport": "地鐵 L2/L5",
-          "notes": "建議提前預約；預留90分鐘",
-          "estimate": 30,
+          "title": "飯店 → 聖家堂",
+          "origin": "@spain",
+          "map": "Basílica de la Sagrada Família, Barcelona, Spain",
+          "notes": "步行至 Clot，L2 往 Paral·lel 至 Sagrada Família，按票面入口報到。 若交通延誤，可沿 Carrer de Mallorca 步行約 1.7 公里／25 分。",
+          "mode": "transit",
+          "category": "交通",
+          "time": "08:30"
+        },
+        {
+          "id": "sag",
+          "title": "Sagrada Família｜聖家堂",
+          "map": "Basílica de la Sagrada Família, Barcelona, Spain",
+          "category": "★ 必去 · 教堂",
+          "notes": "先在誕生立面前看密集的植物與人物雕刻，進入後沿中殿觀察分枝如森林的柱群和彩窗光影，再比較受難立面的簡潔線條。 導航至教堂，實際入口請依票面。",
+          "info": "冬季平日通常 09:00–18:00，估 €30。提前預約，節日時段依票面。",
           "url": "https://sagradafamilia.org/en/tickets",
-          "map": "Sagrada Família, 巴塞隆納"
+          "estimate": 30,
+          "time": "09:30 – 11:10"
         },
         {
-          "time": "12:00",
-          "title": "Sant Pau Art Nouveau Site｜聖保羅現代主義建築群外觀",
-          "transport": "步行約15分鐘",
-          "notes": "",
+          "id": "pau",
+          "title": "Sant Pau Art Nouveau Site｜聖保羅醫院",
+          "map": "Recinte Modernista de Sant Pau, Barcelona, Spain",
+          "category": "● 推薦 · 外觀",
+          "notes": "沿高第大道步行到盡頭，紅磚與彩色陶瓦組成的醫院入口就在眼前。從對街拍攝鐘塔，回頭還能看到聖家堂。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
           "estimate": 0,
-          "url": "",
-          "map": "Recinte Modernista de Sant Pau, 巴塞隆納"
+          "guide": "https://bid.barcelonaturisme.com/wv3/en/page/384/sant-pau-recinte-modernista.html",
+          "origin": "Basílica de la Sagrada Família, Barcelona, Spain",
+          "mode": "walking",
+          "transport": "步行約 20 分",
+          "time": "11:40 – 12:15"
         },
         {
-          "time": "14:30",
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "12:20 – 13:25"
+        },
+        {
+          "title": "聖保羅醫院 → 奎爾公園",
+          "origin": "Recinte Modernista de Sant Pau, Barcelona, Spain",
+          "map": "Park Güell, Carretera del Carmel, Barcelona, Spain",
+          "notes": "預留 60 分，查 H6 至 Travessera de Dalt 再步行上坡，若誤點改叫車。",
+          "url": "https://parkguell.barcelona/index.php/en/planning-your-visit/how-to-get-there",
+          "mode": "transit",
+          "category": "交通",
+          "time": "13:30"
+        },
+        {
+          "id": "guell",
           "title": "Park Güell｜奎爾公園",
-          "transport": "公車或地鐵加步行約35–45分鐘",
-          "notes": "預約時段",
-          "estimate": 18,
+          "map": "Park Güell, Carretera del Carmel, Barcelona, Spain",
+          "category": "★ 必去 · 公園",
+          "notes": "從柱廊走到自然廣場，近看波浪座椅上的彩色碎瓷，再從高處俯瞰城市。沿階梯往下走可看到著名的蜥蜴噴泉。",
+          "info": "冬季建議下午早段，估 €18，提前預約，2027 入園時段待查。",
           "url": "https://parkguell.barcelona/en",
-          "map": "Park Güell, 巴塞隆納"
+          "estimate": 18,
+          "time": "14:40 – 16:30"
         },
         {
-          "time": "18:00",
-          "title": "Three Kings Parade (Cavalcada de Reis)｜三王節遊行",
-          "transport": "地鐵／步行",
-          "notes": "傳統1月5日舉行；2027路線與時間待官方公告",
-          "estimate": 0,
-          "url": "https://www.barcelona.cat/",
-          "map": "Barcelona, Spain"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "title": "返回 Arcelon Hotel",
+          "origin": "Park Güell, Carretera del Carmel, Barcelona, Spain",
+          "map": "@spain",
+          "notes": "步行約 25 分至 Lesseps，L3 至 Catalunya 轉 L1 往 Fondo 至 Navas，留意遊行管制。 ",
+          "mode": "transit",
+          "category": "交通",
+          "time": "16:35"
         }
-      ],
-      "city": "巴塞隆納",
-      "pace": "適中",
-      "summary": "依當日交通及開放時間彈性調整。"
+      ]
     },
     {
       "date": "2027-01-06",
-      "title": "蒙特惠奇山與海邊",
+      "city": "巴塞隆納",
+      "title": "三王節・現代主義建築散步",
+      "pace": "輕鬆",
+      "summary": "10:00 出發 → 米拉之家 → 巴特婁之家 → 約 16:00 回飯店。假日只看外觀。 晚餐自由安排。",
       "activities": [
         {
-          "time": "10:30",
-          "title": "Spain Square & National Art Museum of Catalonia｜西班牙廣場與加泰隆尼亞國家藝術博物館外觀",
-          "transport": "地鐵 L1/L3",
-          "notes": "三王節假日；不依賴室內景點",
+          "title": "飯店 → Diagonal",
+          "origin": "@spain",
+          "map": "Metro Diagonal, Barcelona, Spain",
+          "notes": "Navas 搭 L1 至 Catalunya，轉 L3 往 Trinitat Nova 至 Diagonal。",
+          "mode": "transit",
+          "category": "交通",
+          "time": "10:00"
+        },
+        {
+          "id": "mila",
+          "title": "Casa Milà｜米拉之家",
+          "map": "Casa Milà, Passeig de Gràcia 92, Barcelona, Spain",
+          "category": "● 推薦 · 外觀",
+          "notes": "從斜對街觀察轉角處起伏的石質外牆，找出每一層陽台上不同的鐵藝造型。走近後再看窗戶與石材的細節。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
           "estimate": 0,
-          "url": "",
-          "map": "Plaça d’Espanya, 巴塞隆納"
+          "guide": "https://www.lapedrera.com/en",
+          "origin": "Metro Diagonal, Barcelona, Spain",
+          "mode": "walking",
+          "transport": "步行約 5 分",
+          "time": "10:50 – 11:40"
         },
         {
-          "time": "12:00",
-          "title": "Montjuïc Park & Viewpoints｜蒙特惠奇山公園與觀景點",
-          "transport": "步行／150號公車",
-          "notes": "纜車與城堡如營業可自費選擇",
+          "id": "bat",
+          "title": "Casa Batlló｜巴特婁之家",
+          "map": "Casa Batlló, Passeig de Gràcia 43, Barcelona, Spain",
+          "category": "● 推薦 · 外觀",
+          "notes": "仰望像龍背的屋頂和彩色鱗片般的立面，再比較旁邊阿馬特耶之家的階梯山牆。同一街廓就能看見兩種設計風格。",
+          "info": "戶外免費，免預約。建議白天造訪，遇管制依現場公告。",
           "estimate": 0,
-          "url": "",
-          "map": "Parc de Montjuïc, Barcelona"
+          "guide": "https://www.casabatllo.es/en/",
+          "origin": "Casa Milà, Passeig de Gràcia 92, Barcelona, Spain",
+          "mode": "walking",
+          "transport": "沿格拉西亞大道步行約 10 分",
+          "time": "12:00 – 12:40"
         },
         {
-          "time": "15:00",
-          "title": "Barceloneta Beach & Old Port｜巴塞隆納塔海灘與舊港",
-          "transport": "公車／地鐵約35–45分鐘",
-          "notes": "海邊散步，日落前抵達",
-          "estimate": 0,
-          "url": "",
-          "map": "Barceloneta, 巴塞隆納"
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "12:45 – 15:00"
         },
         {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "title": "返回 Arcelon Hotel",
+          "origin": "Casa Batlló, Passeig de Gràcia 43, Barcelona, Spain",
+          "map": "@spain",
+          "notes": "步行至 Catalunya，L1 往 Fondo 至 Navas，再步行回飯店。 ",
+          "mode": "transit",
+          "category": "交通",
+          "time": "15:10"
         }
-      ],
-      "city": "巴塞隆納",
-      "pace": "輕鬆",
-      "summary": "依當日交通及開放時間彈性調整。"
+      ]
     },
     {
       "date": "2027-01-07",
-      "title": "蒙塞拉特一日遊",
+      "city": "蒙塞拉特",
+      "title": "Montserrat・山中修道院",
+      "pace": "長途",
+      "summary": "07:10 出發 → Espanya → 齒軌列車 → 修道院 → 約 18:00 回飯店。車次為目標，先核對冬季回程。 晚餐自由安排。",
       "activities": [
         {
-          "time": "08:30",
-          "title": "Plaça Espanya → Montserrat",
-          "transport": "FGC R5 + 齒軌火車或纜車",
-          "notes": "約90分鐘；來回交通預算，選對轉乘站",
+          "title": "飯店 → Plaça Espanya",
+          "origin": "@spain",
+          "map": "Plaça d’Espanya, Barcelona, Spain",
+          "notes": "Navas 搭 L1 往 Hospital de Bellvitge 至 Espanya，轉 FGC 留 25 分。",
+          "mode": "transit",
+          "category": "交通",
+          "time": "07:10"
+        },
+        {
+          "title": "Espanya → Monistrol de Montserrat → Montserrat",
+          "origin": "Plaça d’Espanya, Barcelona, Spain",
+          "map": "Monestir de Montserrat, Catalunya, Spain",
+          "notes": "FGC R5 往 Manresa，Monistrol de Montserrat 下車轉 Cremallera，勿在 Aeri 下車。約 100 分，來回估 €30，可先買聯票，預留 20 分轉車。",
+          "url": "https://www.fgc.cat/en/",
+          "mode": "transit",
+          "category": "交通",
+          "via": "Monistrol de Montserrat FGC, Monistrol de Montserrat, Spain",
           "estimate": 30,
-          "url": "https://www.fgc.cat/en/"
+          "time": "08:30 – 10:15"
         },
         {
-          "time": "10:30",
+          "id": "mon",
           "title": "Montserrat Monastery｜蒙塞拉特修道院",
-          "transport": "步行",
-          "notes": "聖殿、黑面聖母等依需求預約",
-          "estimate": 0,
+          "map": "Monestir de Montserrat, Catalunya, Spain",
+          "category": "● 推薦 · 修道院",
+          "notes": "鋸齒狀山峰環繞修道院，晴天從廣場向山谷望去視野開闊。可依預約參觀聖殿與黑面聖母，霧大時留在建築群附近。",
+          "info": "聖殿與黑面聖母須查票種、價格及禮儀時間，建議先預約。",
           "url": "https://www.montserratvisita.com/en/",
-          "map": "Montserrat Monastery, 蒙塞拉特"
-        },
-        {
-          "time": "13:00",
-          "title": "Lunch & Montserrat Scenic Trail｜午餐及蒙塞拉特短程觀景步道",
-          "transport": "步行",
-          "notes": "視冬季天氣與步道狀況調整，午餐店家待安排。",
           "estimate": 0,
-          "url": "",
-          "map": "Monestir de Montserrat, Spain",
-          "category": "午餐"
+          "time": "10:30 – 12:45",
+          "guide": "https://www.montserratvisita.com/ca/com-arribar-hi/cremallera-tren"
         },
         {
-          "time": "15:30",
-          "title": "返回巴塞隆納",
-          "transport": "齒軌／纜車 + R5 約90分鐘",
-          "notes": "",
-          "estimate": 0,
-          "url": ""
+          "title": "午餐／自由活動",
+          "category": "休息",
+          "pendingMeal": true,
+          "time": "13:00 – 15:00"
         },
         {
-          "time": "18:00",
-          "title": "Passeig de Gràcia, Casa Batlló & Casa Milà (La Pedrera)｜格拉西亞大道、巴特婁之家與米拉之家外觀",
-          "transport": "步行",
-          "notes": "如想參觀內部需另訂票",
-          "estimate": 0,
-          "url": "",
-          "map": "Passeig de Gràcia, 蒙塞拉特"
+          "title": "Montserrat → Monistrol → Espanya",
+          "origin": "Monestir de Montserrat, Catalunya, Spain",
+          "map": "Plaça d’Espanya, Barcelona, Spain",
+          "notes": "齒軌下山，留 20 分轉 FGC R5 往 Espanya，約 100 分。已估來回，持聯票免再購。",
+          "url": "https://www.fgc.cat/en/",
+          "mode": "transit",
+          "category": "交通",
+          "via": "Monistrol de Montserrat FGC, Monistrol de Montserrat, Spain",
+          "time": "15:30 – 17:15"
         },
         {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "title": "返回 Arcelon Hotel",
+          "origin": "Plaça d’Espanya, Barcelona, Spain",
+          "map": "@spain",
+          "notes": "L1 往 Fondo 至 Navas，步行回飯店。 ",
+          "mode": "transit",
+          "category": "交通",
+          "time": "17:20"
         }
-      ],
-      "city": "蒙塞拉特",
-      "pace": "適中",
-      "summary": "依當日交通及開放時間彈性調整。"
+      ]
     },
     {
       "date": "2027-01-08",
-      "title": "離開巴塞隆納",
+      "city": "巴塞隆納",
+      "title": "退房・離開巴塞隆納",
+      "pace": "輕鬆",
+      "summary": "回程航班時間未提供，依起飛時間倒推。",
       "activities": [
         {
-          "time": "待確認",
-          "title": "飯店退房 → BCN",
-          "transport": "Aerobús 或地鐵 L9 Sud",
-          "notes": "航班時間未提供；建議依航班倒推，國際航班預留2–3小時",
-          "estimate": 8,
-          "url": "https://aerobusbarcelona.es/"
-        },
-        {
-          "time": "待安排",
-          "category": "午餐",
-          "title": "店家待安排",
-          "pendingMeal": true
-        },
-        {
-          "time": "待安排",
-          "category": "晚餐",
-          "title": "店家待安排",
-          "pendingMeal": true
+          "title": "Arcelon Hotel → BCN",
+          "origin": "@spain",
+          "map": "Aeroport Josep Tarradellas Barcelona-El Prat, El Prat de Llobregat, Spain",
+          "notes": "步行至 Navas，L1 往 Hospital de Bellvitge 至 Torrassa，轉 L9 Sud 往 Aeroport T1，依航廈下車。預留 95 分交通及 2–3 小時報到，早班車不及改搭計程車。",
+          "url": "https://www.tmb.cat/en/visit-barcelona/public-transport/metro-airport",
+          "mode": "transit",
+          "category": "交通",
+          "time": "待確認"
         }
-      ],
-      "city": "巴塞隆納",
-      "pace": "輕鬆",
-      "summary": "依當日交通及開放時間彈性調整。"
+      ]
     }
   ],
   "restaurants": {
     "fortunata": {
       "name": "Osteria da Fortunata",
       "branch": "Pellegrino",
-      "category": "午餐",
-      "type": "手工義大利麵午餐",
+      "type": "手工義大利麵",
       "address": "Via del Pellegrino, 11/12, 00186 Roma, Italy",
       "recommend": "Carbonara、Cacio e Pepe",
       "cost": "€20–30",
       "hours": "週日至週四 12:00–24:00，週五、六 12:00–翌日 00:30",
-      "holiday": "聖誕及跨年期間的特別營業時間待確認。",
+      "holiday": "例行公休與節日調整請查當日公告。",
       "reservation": "建議提前訂位，尚未預訂",
       "url": "https://osteriadafortunata.it/",
-      "booking": "https://osteriadafortunata.it/prenota/"
+      "booking": "https://osteriadafortunata.it/prenota/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "nav": {
+          "minutes": 6,
+          "meters": 450
+        },
+        "pan": {
+          "minutes": 11,
+          "meters": 800
+        },
+        "campo": {
+          "minutes": 2,
+          "meters": 120
+        },
+        "trast": {
+          "minutes": 13,
+          "meters": 1000
+        },
+        "castle": {
+          "minutes": 12,
+          "meters": 850
+        },
+        "tre": {
+          "minutes": 19,
+          "meters": 1400
+        }
+      }
     },
     "romana": {
       "name": "Gelateria La Romana",
       "branch": "Sant’Andrea della Valle",
-      "category": "甜點",
       "type": "義式冰淇淋",
       "address": "Piazza di Sant'Andrea della Valle, 1, Roma, Italy",
       "recommend": "開心果、榛果（口味依現場供應）",
       "cost": "€4–6",
-      "hours": "週日約 12:00–23:00（第三方資料，待店家確認）",
-      "holiday": "聖誕及跨年期間的特別營業時間待確認。",
+      "hours": "約 12:00–23:00，週末可能延長（第三方參考，出發前確認）",
+      "holiday": "例行公休與節日調整請查當日公告。",
       "reservation": "建議現場排隊購買",
-      "url": "https://www.gelateriaromana.com/78-gelateria-roma.php",
-      "hoursSource": "https://www.tripadvisor.it/Restaurant_Review-g187791-d24111608-Reviews-Gelateria_La_Romana-Rome_Lazio.html"
+      "url": "https://www.gelateriaromana.com/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "nav": {
+          "minutes": 5,
+          "meters": 350
+        },
+        "pan": {
+          "minutes": 7,
+          "meters": 500
+        },
+        "campo": {
+          "minutes": 4,
+          "meters": 260
+        },
+        "trast": {
+          "minutes": 15,
+          "meters": 1100
+        },
+        "castle": {
+          "minutes": 13,
+          "meters": 1000
+        },
+        "tre": {
+          "minutes": 15,
+          "meters": 1100
+        },
+        "forum": {
+          "minutes": 20,
+          "meters": 1400
+        }
+      }
     },
     "pastasciutta": {
       "name": "Pastasciutta",
       "branch": "San Pietro",
-      "category": "午餐",
-      "type": "現做義大利麵午餐",
+      "type": "現做義大利麵",
       "address": "Via delle Grazie, 5, 00193 Roma, Italy",
       "recommend": "Spaghetti alla Carbonara",
       "cost": "€8–12",
       "hours": "每日 10:00–22:00",
-      "holiday": "官網註明假日照常營業，當日臨時異動待確認。",
+      "holiday": "例行公休與節日調整請查當日公告。",
       "reservation": "建議現場點餐，排隊久可外帶",
-      "url": "https://www.pastasciuttaroma.it/en/"
+      "url": "https://www.pastasciuttaroma.it/en/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "vat": {
+          "minutes": 9,
+          "meters": 650
+        },
+        "peter": {
+          "minutes": 6,
+          "meters": 450
+        },
+        "castle": {
+          "minutes": 15,
+          "meters": 1100
+        }
+      }
     },
     "oldbridge": {
       "name": "Old Bridge Gelateria",
       "branch": "Vaticano",
-      "category": "甜點",
       "type": "義式冰淇淋",
       "address": "Viale dei Bastioni di Michelangelo, 5, 00192 Roma, Italy",
       "recommend": "開心果、巧克力（口味依現場供應）",
       "cost": "€3–6",
       "hours": "每日 10:00–翌日 00:30",
-      "holiday": "聖誕及跨年期間的特別營業時間待確認。",
+      "holiday": "例行公休與節日調整請查當日公告。",
       "reservation": "建議現場排隊購買",
-      "url": "https://gelateriaoldbridge.com/contatti/"
+      "url": "https://gelateriaoldbridge.com/contatti/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "vat": {
+          "minutes": 5,
+          "meters": 350
+        },
+        "peter": {
+          "minutes": 9,
+          "meters": 700
+        },
+        "castle": {
+          "minutes": 18,
+          "meters": 1300
+        }
+      }
     },
     "marcia": {
       "name": "Marcia",
       "pending": true,
-      "type": "",
-      "address": "",
-      "recommend": "",
-      "cost": "",
-      "hours": "",
-      "reservation": "",
-      "url": ""
+      "country": "italy"
+    },
+    "Baullari": {
+      "name": "Osteria da Fortunata",
+      "branch": "Baullari",
+      "type": "手工義大利麵",
+      "address": "Via dei Baullari 112, Roma, Italia",
+      "recommend": "Carbonara、Cacio e Pepe",
+      "cost": "€20–30",
+      "hours": "週日至四 12:00–23:30，五六至 24:00",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議提前訂位，尚未預訂",
+      "url": "https://osteriadafortunata.it/",
+      "booking": "https://osteriadafortunata.it/prenota/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "nav": {
+          "minutes": 7,
+          "meters": 500
+        },
+        "pan": {
+          "minutes": 11,
+          "meters": 750
+        },
+        "campo": {
+          "minutes": 1,
+          "meters": 55
+        },
+        "trast": {
+          "minutes": 12,
+          "meters": 900
+        },
+        "castle": {
+          "minutes": 13,
+          "meters": 950
+        },
+        "tre": {
+          "minutes": 19,
+          "meters": 1400
+        }
+      }
+    },
+    "Cancelleria": {
+      "name": "Osteria da Fortunata",
+      "branch": "Cancelleria",
+      "type": "手工義大利麵",
+      "address": "Piazza della Cancelleria 87, Roma, Italia",
+      "recommend": "Carbonara、Cacio e Pepe",
+      "cost": "€20–30",
+      "hours": "週日至四 12:00–23:30，五六至 24:00",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議提前訂位，尚未預訂",
+      "url": "https://osteriadafortunata.it/",
+      "booking": "https://osteriadafortunata.it/prenota/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "nav": {
+          "minutes": 6,
+          "meters": 400
+        },
+        "pan": {
+          "minutes": 11,
+          "meters": 750
+        },
+        "campo": {
+          "minutes": 2,
+          "meters": 130
+        },
+        "trast": {
+          "minutes": 14,
+          "meters": 1000
+        },
+        "castle": {
+          "minutes": 13,
+          "meters": 900
+        },
+        "tre": {
+          "minutes": 19,
+          "meters": 1400
+        }
+      }
+    },
+    "Navona": {
+      "name": "Osteria da Fortunata",
+      "branch": "Navona",
+      "type": "手工義大利麵",
+      "address": "Corso del Rinascimento 17, Roma, Italia",
+      "recommend": "Carbonara、Cacio e Pepe",
+      "cost": "€20–30",
+      "hours": "週日至四 11:30–24:00，五六至翌日 00:30",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議提前訂位，尚未預訂",
+      "url": "https://osteriadafortunata.it/",
+      "booking": "https://osteriadafortunata.it/prenota/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "nav": {
+          "minutes": 3,
+          "meters": 220
+        },
+        "pan": {
+          "minutes": 5,
+          "meters": 400
+        },
+        "campo": {
+          "minutes": 5,
+          "meters": 400
+        },
+        "trast": {
+          "minutes": 17,
+          "meters": 1200
+        },
+        "castle": {
+          "minutes": 13,
+          "meters": 950
+        },
+        "tre": {
+          "minutes": 14,
+          "meters": 1000
+        },
+        "spa": {
+          "minutes": 19,
+          "meters": 1400
+        }
+      }
+    },
+    "Pantheon": {
+      "name": "Osteria da Fortunata",
+      "branch": "Pantheon",
+      "type": "手工義大利麵",
+      "address": "Piazza della Rotonda 6, Roma, Italia",
+      "recommend": "Carbonara、Cacio e Pepe",
+      "cost": "€20–30",
+      "hours": "每日 11:00–翌日 00:30",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議提前訂位，尚未預訂",
+      "url": "https://osteriadafortunata.it/",
+      "booking": "https://osteriadafortunata.it/prenota/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "nav": {
+          "minutes": 4,
+          "meters": 300
+        },
+        "pan": {
+          "minutes": 1,
+          "meters": 42
+        },
+        "campo": {
+          "minutes": 10,
+          "meters": 750
+        },
+        "castle": {
+          "minutes": 14,
+          "meters": 1000
+        },
+        "tre": {
+          "minutes": 9,
+          "meters": 650
+        },
+        "spa": {
+          "minutes": 13,
+          "meters": 1000
+        },
+        "forum": {
+          "minutes": 20,
+          "meters": 1400
+        },
+        "pop": {
+          "minutes": 18,
+          "meters": 1400
+        }
+      }
+    },
+    "pecori": {
+      "name": "Osteria da Fortunata",
+      "branch": "Duomo",
+      "type": "手工義大利麵",
+      "address": "Via dei Pecori 9, 50123 Firenze, Italia",
+      "recommend": "Carbonara、Cacio e Pepe",
+      "cost": "€20–30",
+      "hours": "週日至四 12:00–23:30，五六至 24:00",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議提前訂位，尚未預訂",
+      "url": "https://osteriadafortunata.it/",
+      "booking": "https://osteriadafortunata.it/prenota/",
+      "city": "佛羅倫斯",
+      "country": "italy",
+      "near": {
+        "duomo": {
+          "minutes": 2,
+          "meters": 110
+        },
+        "sign": {
+          "minutes": 8,
+          "meters": 600
+        },
+        "bridge": {
+          "minutes": 8,
+          "meters": 550
+        },
+        "smn": {
+          "minutes": 10,
+          "meters": 700
+        }
+      }
+    },
+    "flam": {
+      "name": "Pastasciutta",
+      "branch": "Flaminio",
+      "type": "現做義大利麵",
+      "address": "Piazzale Flaminio 10, Roma, Italia",
+      "recommend": "Spaghetti alla Carbonara",
+      "cost": "€8–12",
+      "hours": "每日 11:00–22:30",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場點餐，排隊久可外帶",
+      "url": "https://www.pastasciuttaroma.it/en/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "pop": {
+          "minutes": 2,
+          "meters": 130
+        },
+        "pinc": {
+          "minutes": 5,
+          "meters": 350
+        },
+        "spa": {
+          "minutes": 13,
+          "meters": 950
+        }
+      }
+    },
+    "bra": {
+      "name": "Pastasciutta",
+      "branch": "Trevi",
+      "type": "現做義大利麵",
+      "address": "Largo Pietro di Brazzà 27, Roma, Italia",
+      "recommend": "Spaghetti alla Carbonara",
+      "cost": "€8–12",
+      "hours": "每日 10:00–22:00",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場點餐，排隊久可外帶",
+      "url": "https://www.pastasciuttaroma.it/en/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "tre": {
+          "minutes": 2,
+          "meters": 130
+        },
+        "spa": {
+          "minutes": 10,
+          "meters": 750
+        },
+        "pan": {
+          "minutes": 9,
+          "meters": 650
+        },
+        "nav": {
+          "minutes": 14,
+          "meters": 1000
+        },
+        "forum": {
+          "minutes": 15,
+          "meters": 1100
+        },
+        "pop": {
+          "minutes": 20,
+          "meters": 1400
+        },
+        "campo": {
+          "minutes": 18,
+          "meters": 1300
+        },
+        "col": {
+          "minutes": 20,
+          "meters": 1500
+        }
+      }
+    },
+    "corso": {
+      "name": "Pastasciutta",
+      "branch": "Corso Vittorio",
+      "type": "現做義大利麵",
+      "address": "Corso Vittorio Emanuele II 93, Roma, Italia",
+      "recommend": "Spaghetti alla Carbonara",
+      "cost": "€8–12",
+      "hours": "每日 11:00–22:00",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場點餐，排隊久可外帶",
+      "url": "https://www.pastasciuttaroma.it/en/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "nav": {
+          "minutes": 6,
+          "meters": 450
+        },
+        "pan": {
+          "minutes": 6,
+          "meters": 400
+        },
+        "campo": {
+          "minutes": 5,
+          "meters": 350
+        },
+        "trast": {
+          "minutes": 16,
+          "meters": 1200
+        },
+        "castle": {
+          "minutes": 15,
+          "meters": 1100
+        },
+        "tre": {
+          "minutes": 14,
+          "meters": 1000
+        },
+        "forum": {
+          "minutes": 18,
+          "meters": 1300
+        },
+        "spa": {
+          "minutes": 19,
+          "meters": 1400
+        }
+      }
+    },
+    "romanaOstiense": {
+      "name": "Gelateria La Romana",
+      "branch": "Ostiense",
+      "type": "義式冰淇淋",
+      "address": "Via Ostiense 48, Roma, Italia",
+      "recommend": "開心果、榛果（口味依現場供應）",
+      "cost": "€4–6",
+      "hours": "週一至四 13:00–24:00，週五六 13:00–翌日 01:00，週日 12:00–24:00（第三方參考，出發前確認）",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場排隊購買",
+      "url": "https://www.gelateriaromana.com/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "ost": {
+          "minutes": 6,
+          "meters": 450
+        }
+      }
+    },
+    "romanaPrati": {
+      "name": "Gelateria La Romana",
+      "branch": "Prati",
+      "type": "義式冰淇淋",
+      "address": "Via Cola di Rienzo 2, Roma, Italia",
+      "recommend": "開心果、榛果（口味依現場供應）",
+      "cost": "€4–6",
+      "hours": "每日 11:00–24:00（第三方參考，出發前確認）",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場排隊購買",
+      "url": "https://www.gelateriaromana.com/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "pop": {
+          "minutes": 8,
+          "meters": 550
+        },
+        "pinc": {
+          "minutes": 11,
+          "meters": 750
+        },
+        "spa": {
+          "minutes": 17,
+          "meters": 1300
+        },
+        "castle": {
+          "minutes": 15,
+          "meters": 1100
+        },
+        "nav": {
+          "minutes": 19,
+          "meters": 1300
+        }
+      }
+    },
+    "romanaFlaminio": {
+      "name": "Gelateria La Romana",
+      "branch": "Flaminio",
+      "type": "義式冰淇淋",
+      "address": "Piazzale Flaminio 34, Roma, Italia",
+      "recommend": "開心果、榛果（口味依現場供應）",
+      "cost": "€4–6",
+      "hours": "約 12:00–24:00（第三方參考，出發前確認）",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場排隊購買",
+      "url": "https://www.gelateriaromana.com/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "pop": {
+          "minutes": 2,
+          "meters": 130
+        },
+        "pinc": {
+          "minutes": 5,
+          "meters": 350
+        },
+        "spa": {
+          "minutes": 13,
+          "meters": 950
+        }
+      }
+    },
+    "romanaXX Settembre": {
+      "name": "Gelateria La Romana",
+      "branch": "XX Settembre",
+      "type": "義式冰淇淋",
+      "address": "Via XX Settembre 60, Roma, Italia",
+      "recommend": "開心果、榛果（口味依現場供應）",
+      "cost": "€4–6",
+      "hours": "平日 12:00–24:00，週末 11:00–24:00（第三方參考，出發前確認）",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場排隊購買",
+      "url": "https://www.gelateriaromana.com/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "term": {
+          "minutes": 13,
+          "meters": 900
+        }
+      }
+    },
+    "oldbridgeScala": {
+      "name": "Old Bridge Gelateria",
+      "branch": "Trastevere",
+      "type": "義式冰淇淋",
+      "address": "Via della Scala 70, 00153 Roma, Italia",
+      "recommend": "開心果、巧克力（口味依現場供應）",
+      "cost": "€3–6",
+      "hours": "週一至六 10:00–翌日 02:00，週日 14:30–翌日 02:00",
+      "holiday": "例行公休與節日調整請查當日公告。",
+      "reservation": "建議現場排隊購買",
+      "url": "https://gelateriaoldbridge.com/contatti/",
+      "city": "羅馬",
+      "country": "italy",
+      "near": {
+        "trast": {
+          "minutes": 3,
+          "meters": 220
+        },
+        "campo": {
+          "minutes": 11,
+          "meters": 800
+        },
+        "nav": {
+          "minutes": 18,
+          "meters": 1300
+        }
+      }
     }
+  },
+  "areas": {
+    "term": {
+      "title": "羅馬中央車站",
+      "map": "Roma Termini, Roma, Italia"
+    },
+    "ost": {
+      "title": "奧斯蒂恩塞站",
+      "map": "Stazione ferroviaria Roma Ostiense, Italia"
+    },
+    "smn": {
+      "title": "佛羅倫斯中央車站",
+      "map": "Firenze Santa Maria Novella, Firenze, Italia"
+    },
+    "sign": {
+      "title": "領主廣場",
+      "map": "Piazza della Signoria, Firenze, Italia"
+    }
+  },
+  "pins": {
+    "Colosseo, Piazza del Colosseo, Roma, Italia": "ChIJrRMgU7ZhLxMRxAOFkC7I8Sg",
+    "Torre di Pisa, Piazza del Duomo, Pisa, Italia": "ChIJzYhOxKaR1RIRA_xU1bGp7DI",
+    "Metro Laurentina, Roma, Italia": "ChIJ720bBAGLJRMRt4sIheC_o74",
+    "Gaurico/Stazione Metro Laurentina, Roma, Italia": "ChIJkdd37QCLJRMRkvxZgHWgfzs",
+    "Arcidiacono/Giorgi, Via dell’Arcidiacono, Roma, Italia": "ChIJdWkeMcqLJRMRuJKjV3Cywy4",
+    "Napoli Centrale, Napoli, Italia": "ChIJ8xuBWRYIOxMRhz3A0vLq9yY",
+    "Napoli Piazza Garibaldi Circumvesuviana, Napoli, Italia": "ChIJx1mBpRcIOxMRsQgC_VsWGXg",
+    "Pompei Scavi Villa dei Misteri, Pompei, Italia": "ChIJqeIb2La8OxMRYtuj20pdF5c",
+    "Firenze Santa Maria Novella, Firenze, Italia": "ChIJiVAKEaVWKhMRKcPGvSboWBk",
+    "Pisa Centrale, Pisa, Italia": "ChIJGWmX7pyR1RIRafa8X-Nc5uc",
+    "Musei Vaticani, Viale Vaticano, Roma, Italia": "ChIJKcGbg2NgLxMRthZkUqDs4M8",
+    "Osteria da Fortunata, Piazza della Rotonda 6, Roma, Italia": "ChIJuYJisWZhLxMRpUAr2w88dZ4"
   }
 }
