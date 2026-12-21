@@ -8,3 +8,15 @@
 - 車資與車程為規劃參考，實際班次和臨時管制請查住宿與交通頁的來源。
 
 本機預覽請執行 `python3 -m http.server 8000 --bind 127.0.0.1`，再開啟 http://127.0.0.1:8000/ 。若直接雙擊 index.html，請依畫面提示選取同一資料夾的 itinerary.json。更新 app.js 時請同步調整 index.html 引用的版本號，避免瀏覽器沿用舊程式。
+
+## 美食推薦
+
+在 itinerary.json 的 restaurants 以唯一代號管理店家。category 可用「午餐」、「晚餐」或「甜點」。pending 設為 true 代表店家待確認，資料核實後移除。網站依日期內的引用自動判定「已安排行程」或「待安排」。
+
+要安排用餐，移除當日對應的 pendingMeal 項目，在實際用餐位置插入以下格式的活動，並依步行距離調整時間。
+
+```json
+{"time":"12:00 – 13:00","restaurant":"fortunata","transport":"步行約 7–10 分鐘"}
+```
+
+上一個活動需有 map 或餐廳代號。用餐後的景點可設 fromPrevious 為 true、mode 為 walking，自動沿用前一站的地址。美食專區和每日行程共用店家資料，日期只需在 days 修改。

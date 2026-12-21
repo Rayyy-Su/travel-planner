@@ -9,10 +9,10 @@ function E(tag, text, className) {
 }
 
 const countries = ['italy', 'spain'];
-const views = ['daily', 'stay', 'tickets'];
+const views = ['daily', 'stay', 'food', 'tickets'];
 const weekdays = '日一二三四五六';
 const week = date => weekdays[new Date(date + 'T12:00:00Z').getUTCDay()];
-let days = [], stays = {}, country = 'italy', selected, view = 'daily';
+let restaurants = {}, days = [], stays = {}, country = 'italy', selected, view = 'daily';
 
 function subset() {
   const stay = stays[country];
@@ -56,9 +56,81 @@ function links(a, day) {
                  link('轉乘後', directions(a.via, dest)));
     }
   }
+  if (a.restaurant) {
+    const shop = restaurants[a.restaurant];
+    if (shop.url) row.append(link('官方網站', shop.url));
+    if (shop.booking) row.append(link('訂位', shop.booking));
+    if (shop.hoursSource) row.append(link('營業時間參考', shop.hoursSource));
+  }
   if (a.url) row.append(link('官方訂票／資訊', a.url));
   if (a.source) row.append(link('參考班表', a.source));
   return row;
+}
+
+// Resolve restaurant addresses first so consecutive meals use the right walking origin.
+function resolveStops(day) {
+  const activities = [];
+  for (const raw of day.activities) {
+    const stop = {...raw};
+    if (stop.restaurant) {
+      const shop = restaurants[stop.restaurant];
+      stop.title = shopTitle(shop);
+      stop.category = shop.category;
+      stop.map = shop.address;
+      stop.mode = 'walking';
+    }
+    if (stop.restaurant || stop.fromPrevious) {
+      stop.origin = activities.at(-1)?.map;
+    }
+    activities.push(stop);
+  }
+  return {...day, activities};
+}
+
+function shopTitle(shop) {
+  return shop.name + (shop.branch ? ' · ' + shop.branch : '') + '｜' + (shop.type || '餐飲類型待確認');
+}
+
+function shopInfo(box, shop) {
+  box.append(E('p', shop.address || '地址待確認'),
+    E('p', '推薦餐點 · ' + (shop.recommend || '待確認')),
+    E('p', '預估消費 · ' + (shop.cost ? shop.cost + '／人' : '待確認') + '　訂位 · ' + (shop.reservation || '待確認')),
+    E('p', '營業時間 · ' + (shop.hours || '待確認') + (shop.holiday ? '。' + shop.holiday : '')));
+}
+
+function renderFood(panel, heading) {
+  heading.append(E('div', 'FOOD & DINING', 'eyebrow'), E('h2', '美食推薦'),
+    E('p', '全程餐廳與甜點店 · 已排入行程的店家可點選日期查看當天動線。'));
+  for (const [id, shop] of Object.entries(restaurants)) {
+    const visits = days.flatMap(day => day.activities.filter(a => a.restaurant === id)
+      .map(stop => ({day, stop})));
+    const card = E('div', null, 'ticket');
+    const status = shop.pending ? '待確認' : visits.length ? '已安排行程' : '待安排';
+    card.append(E('h3', shopTitle(shop)), E('span', status, 'tag'));
+    if (shop.category) card.append(E('span', shop.category));
+    if (shop.pending) card.append(E('p', '店家名稱及地址待確認。'));
+    shopInfo(card, shop);
+    if (!visits.length) {
+      card.append(E('p', '日期與時間待安排'));
+      if (shop.address || shop.url) card.append(links({restaurant: id, map: shop.address}));
+      else card.append(E('p', '官方網站與地圖待確認'));
+    }
+    for (const {day, stop} of visits) {
+      const actions = links(stop);
+      const jump = E('button', day.date.replaceAll('-', '/') + ' · ' + stop.time + ' →');
+      jump.onclick = () => {
+        if (!subset().includes(day)) country = countries.find(id =>
+          day.date >= stays[id].checkIn && day.date <= stays[id].checkOut);
+        selected = day.date;
+        view = 'daily';
+        render();
+        $('panel').querySelectorAll('.event')[day.activities.indexOf(stop)].scrollIntoView({block:'center'});
+      };
+      actions.prepend(jump);
+      card.append(actions);
+    }
+    panel.append(card);
+  }
 }
 
 function details(a, day, className) {
@@ -71,6 +143,7 @@ function details(a, day, className) {
   }
   if (a.transport) info.append(E('span', a.transport));
   box.append(info);
+  if (a.restaurant) shopInfo(box, restaurants[a.restaurant]);
   if (a.notes) box.append(E('p', a.notes));
   if (a.estimate > 0 && !a.notes?.includes('€')) box.append(E('p', '參考費用 €' + a.estimate));
   box.append(links(a, day));
@@ -119,6 +192,7 @@ function render() {
   const dates = $('dates'), panel = $('panel'), heading = E('div', null, 'heading');
   panel.replaceChildren(heading);
   dates.hidden = view !== 'daily';
+  if (view === 'food') return renderFood(panel, heading);
   if (view === 'stay') return renderStay(panel, heading);
   if (view === 'tickets') return renderTickets(panel, heading);
 
@@ -143,6 +217,14 @@ function render() {
   const events = E('div', null, 'events');
   for (const a of day.activities) {
     const row = E('div', null, 'event'), time = E('div', null, 'time');
+    if (a.pendingMeal) {
+      row.classList.add('pending');
+      const label = E('div');
+      label.append(E('span', a.category, 'tag'), E('span', a.title));
+      row.append(E('div', a.time, 'time'), label);
+      events.append(row);
+      continue;
+    }
     const [start, end] = a.time.split(' – ');
     if (start.startsWith('翌日 ')) time.append(E('small', '翌日'));
     time.append(E('div', start.replace(/^翌日 /, '')));
@@ -204,7 +286,7 @@ async function loadItinerary(file) {
     if (file) {
       source = await file.text();
     } else {
-      const response = await fetch('./itinerary.json?v=2', {cache: 'no-store'});
+      const response = await fetch('./itinerary.json?v=3', {cache: 'no-store'});
       if (!response.ok) {
         showLoadOptions('無法取得 itinerary.json（HTTP ' + response.status + '），請確認行程檔已發布。');
         return;
@@ -219,7 +301,8 @@ async function loadItinerary(file) {
       return;
     }
     message = '無法顯示行程，請檢查日期和活動欄位。';
-    ({days, stays} = data);
+    ({days, stays, restaurants = {}} = data);
+    days = days.map(resolveStops);
     render();
   } catch (error) {
     console.error(error);
