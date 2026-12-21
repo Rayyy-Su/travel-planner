@@ -1,17 +1,40 @@
 [
   {
     "date": "2026-12-26",
-    "title": "抵達羅馬",
+    "title": "抵達義大利",
     "activities": [
       {
         "time": "18:35",
-        "title": "FCO 抵達",
-        "transport": "Leonardo Express 至 Termini 約32分鐘",
-        "notes": "入境、領行李、入住；車票每人估算",
+        "title": "抵達 FCO 機場",
+        "transport": "航班抵達",
+        "notes": "入境、領取行李預留約 60–75 分鐘。",
+        "estimate": 0,
+        "category": "航班",
+        "map": "Fiumicino Airport"
+      },
+      {
+        "time": "19:45 – 20:45",
+        "title": "FCO → Roma Termini",
+        "transport": "Leonardo Express · 32 分鐘",
+        "notes": "成人 €14；機場巴士約 €6–8、50–70 分鐘；FL1 約 €8，視飯店位置選擇。",
         "estimate": 14,
-        "url": "https://www.trenitalia.com/"
+        "category": "交通",
+        "url": "https://www.trenitalia.com/",
+        "map": "Roma Termini",
+        "origin": "Fiumicino Airport"
+      },
+      {
+        "time": "21:00",
+        "title": "飯店入住與晚餐",
+        "transport": "步行 / 市區交通 · 視住宿地點",
+        "notes": "",
+        "estimate": 0,
+        "category": "住宿"
       }
-    ]
+    ],
+    "city": "羅馬",
+    "pace": "輕鬆",
+    "summary": "抵達後直接入住，不安排需要預約的景點。"
   },
   {
     "date": "2026-12-27",
@@ -49,7 +72,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "羅馬",
+    "pace": "適中",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2026-12-28",
@@ -79,7 +105,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "梵蒂岡",
+    "pace": "適中",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2026-12-29",
@@ -125,7 +154,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "佛羅倫斯",
+    "pace": "適中",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2026-12-30",
@@ -155,7 +187,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "羅馬",
+    "pace": "適中",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2026-12-31",
@@ -185,7 +220,10 @@
         "estimate": 0,
         "url": "https://www.turismoroma.it/en"
       }
-    ]
+    ],
+    "city": "羅馬",
+    "pace": "輕鬆",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-01",
@@ -215,7 +253,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "羅馬",
+    "pace": "輕鬆",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-02",
@@ -261,7 +302,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "龐貝・拿坡里",
+    "pace": "適中",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-03",
@@ -283,7 +327,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "羅馬",
+    "pace": "輕鬆",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-04",
@@ -337,7 +384,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "巴塞隆納",
+    "pace": "輕鬆",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-05",
@@ -375,7 +425,10 @@
         "estimate": 0,
         "url": "https://www.barcelona.cat/"
       }
-    ]
+    ],
+    "city": "巴塞隆納",
+    "pace": "適中",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-06",
@@ -405,7 +458,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "巴塞隆納",
+    "pace": "輕鬆",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-07",
@@ -451,7 +507,10 @@
         "estimate": 0,
         "url": ""
       }
-    ]
+    ],
+    "city": "蒙塞拉特",
+    "pace": "適中",
+    "summary": "依當日交通及開放時間彈性調整。"
   },
   {
     "date": "2027-01-08",
@@ -465,6 +524,9 @@
         "estimate": 8,
         "url": "https://aerobusbarcelona.es/"
       }
-    ]
+    ],
+    "city": "巴塞隆納",
+    "pace": "輕鬆",
+    "summary": "依當日交通及開放時間彈性調整。"
   }
 ]
