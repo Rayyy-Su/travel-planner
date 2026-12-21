@@ -1,0 +1,470 @@
+[
+  {
+    "date": "2026-12-26",
+    "title": "抵達羅馬",
+    "activities": [
+      {
+        "time": "18:35",
+        "title": "FCO 抵達",
+        "transport": "Leonardo Express 至 Termini 約32分鐘",
+        "notes": "入境、領行李、入住；車票每人估算",
+        "estimate": 14,
+        "url": "https://www.trenitalia.com/"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "title": "羅馬歷史中心",
+    "activities": [
+      {
+        "time": "10:00",
+        "title": "Piazza Navona",
+        "transport": "步行",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "11:00",
+        "title": "Pantheon",
+        "transport": "步行約7分鐘",
+        "notes": "確認門票",
+        "estimate": 5,
+        "url": "https://www.museiitaliani.it/"
+      },
+      {
+        "time": "14:00",
+        "title": "Trevi Fountain",
+        "transport": "步行約8分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "15:30",
+        "title": "Spanish Steps / Via dei Condotti",
+        "transport": "步行約10分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-28",
+    "title": "梵蒂岡",
+    "activities": [
+      {
+        "time": "09:00",
+        "title": "Vatican Museums / Sistine Chapel",
+        "transport": "地鐵 A 線 Ottaviano 或 Cipro",
+        "notes": "預約時段；預留3小時",
+        "estimate": 25,
+        "url": "https://tickets.museivaticani.va/"
+      },
+      {
+        "time": "13:30",
+        "title": "St Peter’s Basilica",
+        "transport": "步行約20分鐘",
+        "notes": "教堂一般免費；安檢排隊",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "16:00",
+        "title": "Castel Sant’Angelo 外觀及橋",
+        "transport": "步行約15分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "title": "佛羅倫斯一日遊",
+    "activities": [
+      {
+        "time": "08:00",
+        "title": "Roma Termini → Firenze SMN",
+        "transport": "高鐵約90分鐘",
+        "notes": "來回預算；未核實班次",
+        "estimate": 60,
+        "url": "https://www.italotreno.com/"
+      },
+      {
+        "time": "10:00",
+        "title": "Duomo / Piazza della Signoria",
+        "transport": "步行",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "13:00",
+        "title": "Uffizi Gallery",
+        "transport": "步行",
+        "notes": "預約門票",
+        "estimate": 29,
+        "url": "https://www.uffizi.it/en/tickets"
+      },
+      {
+        "time": "15:45",
+        "title": "Ponte Vecchio / Piazzale Michelangelo",
+        "transport": "步行約30分鐘至觀景台",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "19:00",
+        "title": "返回羅馬",
+        "transport": "高鐵約90分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "title": "古羅馬",
+    "activities": [
+      {
+        "time": "09:30",
+        "title": "Colosseum",
+        "transport": "地鐵 B 線 Colosseo",
+        "notes": "預約聯票",
+        "estimate": 18,
+        "url": "https://ticketing.colosseo.it/en"
+      },
+      {
+        "time": "11:00",
+        "title": "Roman Forum / Palatine Hill",
+        "transport": "步行",
+        "notes": "聯票涵蓋",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "15:30",
+        "title": "Piazza Venezia / Vittoriano",
+        "transport": "步行約15分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-31",
+    "title": "公園與跨年",
+    "activities": [
+      {
+        "time": "10:30",
+        "title": "Villa Borghese / Pincio",
+        "transport": "步行",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "13:30",
+        "title": "Piazza del Popolo / Via del Corso",
+        "transport": "步行",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "21:00",
+        "title": "跨年活動（選擇性）",
+        "transport": "視官方公告",
+        "notes": "活動地點及交通未確認",
+        "estimate": 0,
+        "url": "https://www.turismoroma.it/en"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "title": "Trastevere 慢遊",
+    "activities": [
+      {
+        "time": "11:00",
+        "title": "Campo de’ Fiori / Ponte Sisto",
+        "transport": "步行",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "13:00",
+        "title": "Trastevere / Santa Maria",
+        "transport": "步行",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "15:30",
+        "title": "Janiculum Hill",
+        "transport": "步行約25分鐘",
+        "notes": "元旦以戶外景點為主",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "title": "龐貝與拿坡里",
+    "activities": [
+      {
+        "time": "07:30",
+        "title": "Roma → Napoli Centrale",
+        "transport": "高鐵約75分鐘",
+        "notes": "來回預算",
+        "estimate": 60,
+        "url": "https://www.trenitalia.com/"
+      },
+      {
+        "time": "09:00",
+        "title": "Napoli → Pompei Scavi",
+        "transport": "Circumvesuviana 約40分鐘",
+        "notes": "來回預算",
+        "estimate": 8,
+        "url": ""
+      },
+      {
+        "time": "10:00",
+        "title": "Pompeii Archaeological Park",
+        "transport": "步行",
+        "notes": "票價待確認",
+        "estimate": 25,
+        "url": "https://pompeiisites.org/en/buy-tickets/"
+      },
+      {
+        "time": "15:15",
+        "title": "Naples 老城 / Pizza",
+        "transport": "火車返回拿坡里",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "20:00",
+        "title": "返回羅馬",
+        "transport": "高鐵約75分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2027-01-03",
+    "title": "羅馬彈性日",
+    "activities": [
+      {
+        "time": "10:00",
+        "title": "免費博物館日或市區補遊",
+        "transport": "步行／地鐵",
+        "notes": "確認免費首週日政策與入場安排",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "16:00",
+        "title": "回飯店整理行李",
+        "transport": "步行／地鐵",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2027-01-04",
+    "title": "飛往巴塞隆納・哥德區",
+    "activities": [
+      {
+        "time": "04:15",
+        "title": "飯店 → FCO",
+        "transport": "預約計程車約45分鐘",
+        "notes": "符合固定費率區域時每車估算",
+        "estimate": 55,
+        "url": ""
+      },
+      {
+        "time": "07:25",
+        "title": "FCO → BCN",
+        "transport": "航班",
+        "notes": "09:15 抵達",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "10:30",
+        "title": "BCN → 市區飯店",
+        "transport": "Aerobús 約35–45分鐘",
+        "notes": "寄放行李；依航廈搭 A1/A2",
+        "estimate": 8,
+        "url": "https://aerobusbarcelona.es/"
+      },
+      {
+        "time": "13:30",
+        "title": "La Rambla / La Boqueria",
+        "transport": "步行",
+        "notes": "午餐；確認市場營業",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "15:00",
+        "title": "Barri Gòtic / Barcelona Cathedral / Plaça Reial",
+        "transport": "步行約10–20分鐘",
+        "notes": "教堂外觀免費，內部另購票",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "17:00",
+        "title": "El Born / Santa Maria del Mar",
+        "transport": "步行約15分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2027-01-05",
+    "title": "高第建築與三王節遊行",
+    "activities": [
+      {
+        "time": "09:30",
+        "title": "Sagrada Família",
+        "transport": "地鐵 L2/L5",
+        "notes": "建議提前預約；預留90分鐘",
+        "estimate": 30,
+        "url": "https://sagradafamilia.org/en/tickets"
+      },
+      {
+        "time": "12:00",
+        "title": "Recinte Modernista de Sant Pau 外觀",
+        "transport": "步行約15分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "14:30",
+        "title": "Park Güell",
+        "transport": "公車或地鐵加步行約35–45分鐘",
+        "notes": "預約時段",
+        "estimate": 18,
+        "url": "https://parkguell.barcelona/en"
+      },
+      {
+        "time": "18:00",
+        "title": "Cavalcada de Reis 三王節遊行",
+        "transport": "地鐵／步行",
+        "notes": "傳統1月5日舉行；2027路線與時間待官方公告",
+        "estimate": 0,
+        "url": "https://www.barcelona.cat/"
+      }
+    ]
+  },
+  {
+    "date": "2027-01-06",
+    "title": "蒙特惠奇山與海邊",
+    "activities": [
+      {
+        "time": "10:30",
+        "title": "Plaça d’Espanya / MNAC 外觀",
+        "transport": "地鐵 L1/L3",
+        "notes": "三王節假日；不依賴室內景點",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "12:00",
+        "title": "Montjuïc 公園與觀景點",
+        "transport": "步行／150號公車",
+        "notes": "纜車與城堡如營業可自費選擇",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "15:00",
+        "title": "Barceloneta / Port Vell",
+        "transport": "公車／地鐵約35–45分鐘",
+        "notes": "海邊散步，日落前抵達",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2027-01-07",
+    "title": "蒙塞拉特一日遊",
+    "activities": [
+      {
+        "time": "08:30",
+        "title": "Plaça Espanya → Montserrat",
+        "transport": "FGC R5 + 齒軌火車或纜車",
+        "notes": "約90分鐘；來回交通預算，選對轉乘站",
+        "estimate": 30,
+        "url": "https://www.fgc.cat/en/"
+      },
+      {
+        "time": "10:30",
+        "title": "Montserrat Monastery",
+        "transport": "步行",
+        "notes": "聖殿、黑面聖母等依需求預約",
+        "estimate": 0,
+        "url": "https://www.montserratvisita.com/en/"
+      },
+      {
+        "time": "13:00",
+        "title": "午餐及短程觀景步道",
+        "transport": "步行",
+        "notes": "視冬季天氣與步道狀況調整",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "15:30",
+        "title": "返回巴塞隆納",
+        "transport": "齒軌／纜車 + R5 約90分鐘",
+        "notes": "",
+        "estimate": 0,
+        "url": ""
+      },
+      {
+        "time": "18:00",
+        "title": "Passeig de Gràcia / Casa Batlló / La Pedrera 外觀",
+        "transport": "步行",
+        "notes": "如想參觀內部需另訂票",
+        "estimate": 0,
+        "url": ""
+      }
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "title": "離開巴塞隆納",
+    "activities": [
+      {
+        "time": "待確認",
+        "title": "飯店退房 → BCN",
+        "transport": "Aerobús 或地鐵 L9 Sud",
+        "notes": "航班時間未提供；建議依航班倒推，國際航班預留2–3小時",
+        "estimate": 8,
+        "url": "https://aerobusbarcelona.es/"
+      }
+    ]
+  }
+]

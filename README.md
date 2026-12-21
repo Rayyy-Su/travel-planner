@@ -1,7 +1,10 @@
-# 旅行手帳 GitHub Pages
-1. 建立 GitHub repository（免費帳號可用 public repository）。
-2. 將 index.html、data.js、app.js 上傳至 repository 根目錄並 commit。
-3. Settings → Pages → Build and deployment → Deploy from a branch → main / (root) → Save。
-4. 等待部署，開啟 Pages 顯示的網址。
+# Italy & Spain — 行程分享網站
 
-網站編輯會自動寫入 localStorage，僅限同一瀏覽器、同一網址與使用者設定檔。請定期匯出 JSON。修改 data.js 只會改變預設資料；已有本機資料時不會自動覆蓋，先備份再按還原預設即可載入新版。費用欄位請自行統一為每人或全團金額，預設包含部分每車費用，並非完整旅行預算。所有交通班次、門票價格及節日活動均需自行確認。1/8 航班時間尚未提供。
+將本資料夾內四個檔案上傳至 GitHub repository 根目錄。Settings → Pages → Deploy from a branch → main → / (root) → Save。
+
+## 更新行程
+在 GitHub 開啟 itinerary.json，點選鉛筆編輯，修改日期、標題或 activities 內的 time、title、transport、notes、estimate、url，然後 Commit changes。保留 JSON 格式（雙引號、逗號）。GitHub Pages 重新部署後，所有訪客重新整理即可讀取更新。手機亦可使用 GitHub 網頁編輯。無需開啟筆電。
+
+不使用 localStorage，不提供訪客編輯或記帳功能。資料以 GitHub 上的 JSON 為準。公開 repository 不要放入訂房代碼或私人資訊。票價、班次及假日安排為估算，尚未核實。照片未內附，避免外部圖片授權與失效問題。
+
+本機預覽：在資料夾執行 python3 -m http.server 8000，開啟 http://localhost:8000 。直接雙擊 HTML 可能因瀏覽器限制無法載入 JSON。
