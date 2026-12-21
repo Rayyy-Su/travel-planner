@@ -1,532 +1,828 @@
-[
-  {
-    "date": "2026-12-26",
-    "title": "抵達義大利",
-    "activities": [
-      {
-        "time": "18:35",
-        "title": "抵達 FCO 機場",
-        "transport": "航班抵達",
-        "notes": "入境、領取行李預留約 60–75 分鐘。",
-        "estimate": 0,
-        "category": "航班",
-        "map": "Fiumicino Airport"
-      },
-      {
-        "time": "19:45 – 20:45",
-        "title": "FCO → Roma Termini",
-        "transport": "Leonardo Express · 32 分鐘",
-        "notes": "成人 €14；機場巴士約 €6–8、50–70 分鐘；FL1 約 €8，視飯店位置選擇。",
-        "estimate": 14,
-        "category": "交通",
-        "url": "https://www.trenitalia.com/",
-        "map": "Roma Termini",
-        "origin": "Fiumicino Airport"
-      },
-      {
-        "time": "21:00",
-        "title": "飯店入住與晚餐",
-        "transport": "步行 / 市區交通 · 視住宿地點",
-        "notes": "",
-        "estimate": 0,
-        "category": "住宿"
-      }
-    ],
-    "city": "羅馬",
-    "pace": "輕鬆",
-    "summary": "抵達後直接入住，不安排需要預約的景點。"
+{
+  "stays": {
+    "italy": {
+      "name": "Occidental Aran Park",
+      "address": "Via Riccardo Forster, 24, Rome, Lazio, 00143, Italy",
+      "checkIn": "2026-12-26",
+      "checkOut": "2027-01-04",
+      "nights": 9,
+      "url": "https://www.barcelo.com/it-it/occidental-aran-park/",
+      "routes": [
+        {
+          "title": "飯店 ⇄ Laurentina ⇄ 市中心",
+          "transport": "762 環線 · 步行約 5–10 分鐘，公車約 15–25 分鐘",
+          "notes": "去程從 Arcidiacono（74863）搭到 Gaurico/Stazione Metro Laurentina（82683），轉 Metro B。回程在 Gaurico（82148）確認車輛往 Gradi 方向。762 兩次經過地鐵站，請核對站牌。",
+          "origin": "@italy",
+          "map": "Laurentina Metro B, Roma",
+          "via": "Fermata Arcidiacono, Via dell’Arcidiacono, Roma",
+          "url": "https://viaggiacon.atac.roma.it/?cercaLinee=1&lineCode=762&pathCode=762A",
+          "firstMode": "walking"
+        },
+        {
+          "title": "候車與末班",
+          "notes": "近期參考班距約 20–30 分鐘，晚間可能等近 50 分鐘。12/26 採假日班表，12/28–30 採學校放假平日班表。旅程各日 762 到站時間待確認。地圖會依查詢時間重算路線。",
+          "source": "https://www.transitlive.fi/routes/it/roma/atac/bus-762/"
+        },
+        {
+          "title": "市區單程票 BIT",
+          "notes": "每人 €1.50，首次驗票起 100 分鐘內可轉公車，地鐵限一次進站，站內可換線。逾時另購票。",
+          "url": "https://atac.roma.it/biglietti-e-abbonamenti/bit"
+        },
+        {
+          "title": "飯店 → Roma Termini",
+          "transport": "762 → Laurentina → Metro B · 估 65–100 分鐘",
+          "notes": "一般時段估 €1.50／人。12/29 和 1/2 搭早班高鐵，建議另約計程車直達。",
+          "origin": "@italy",
+          "map": "Roma Termini, Roma"
+        },
+        {
+          "title": "跨年與元旦",
+          "notes": "12/31 地鐵末班延至翌日 02:30，762 不在延駛名單。1/1 早上 08:00 起採假日班表。",
+          "url": "https://www.atac.roma.it/tempo-reale/il-piano-della-mobilita%27-per-le-festivita%27-natalizie--tre-linee-free--metro-e-bus-potenziati-e-l--abbonamento-speciale-a-10-euro"
+        },
+        {
+          "title": "FCO ⇄ 飯店",
+          "notes": "羅馬市白色計程車往返約 30–50 分鐘／趟。飯店在城牆外，市中心固定價不適用。符合 GRA 環道內往返 FCO 條件時，市定上限 €80。私人接送另詢價。",
+          "origin": "@italy",
+          "map": "Fiumicino Aeroporto, FCO, Italy",
+          "mode": "driving",
+          "url": "https://www.comune.roma.it/web-resources/cms/documents/TariffarioTaxi_giugno2026.pdf"
+        },
+        {
+          "title": "FCO → 飯店（大眾運輸備選）",
+          "category": "交通",
+          "transport": "FL1 火車 → Metro B → 762 · 約 90–135 分鐘",
+          "notes": "12/26 為假日，FL1 通常每 30 分鐘一班。搭至 Roma Ostiense，步行轉 Piramide 站 B 線往 Laurentina，再從 Gaurico 搭 762 到 Arcidiacono。估 €8 + €1.50／人，約 21:30–22:15 入住。若公車久候，末段改叫車，另計車費。",
+          "origin": "Fiumicino Aeroporto, FCO, Italy",
+          "map": "@italy",
+          "mode": "transit",
+          "url": "https://www.trenitalia.com/en/services/connections-to-and-from-rome-fiumicino-airport.html",
+          "via": "Roma Ostiense, Roma",
+          "id": "airportTrain"
+        }
+      ]
+    },
+    "spain": {
+      "name": "",
+      "address": "",
+      "checkIn": "2027-01-04",
+      "checkOut": "2027-01-08",
+      "routes": []
+    }
   },
-  {
-    "date": "2026-12-27",
-    "title": "羅馬歷史中心",
-    "activities": [
-      {
-        "time": "10:00",
-        "title": "Piazza Navona",
-        "transport": "步行",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "11:00",
-        "title": "Pantheon",
-        "transport": "步行約7分鐘",
-        "notes": "確認門票",
-        "estimate": 5,
-        "url": "https://www.museiitaliani.it/"
-      },
-      {
-        "time": "14:00",
-        "title": "Trevi Fountain",
-        "transport": "步行約8分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "15:30",
-        "title": "Spanish Steps / Via dei Condotti",
-        "transport": "步行約10分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "羅馬",
-    "pace": "適中",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2026-12-28",
-    "title": "梵蒂岡",
-    "activities": [
-      {
-        "time": "09:00",
-        "title": "Vatican Museums / Sistine Chapel",
-        "transport": "地鐵 A 線 Ottaviano 或 Cipro",
-        "notes": "預約時段；預留3小時",
-        "estimate": 25,
-        "url": "https://tickets.museivaticani.va/"
-      },
-      {
-        "time": "13:30",
-        "title": "St Peter’s Basilica",
-        "transport": "步行約20分鐘",
-        "notes": "教堂一般免費；安檢排隊",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "16:00",
-        "title": "Castel Sant’Angelo 外觀及橋",
-        "transport": "步行約15分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "梵蒂岡",
-    "pace": "適中",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2026-12-29",
-    "title": "佛羅倫斯一日遊",
-    "activities": [
-      {
-        "time": "08:00",
-        "title": "Roma Termini → Firenze SMN",
-        "transport": "高鐵約90分鐘",
-        "notes": "來回預算；未核實班次",
-        "estimate": 60,
-        "url": "https://www.italotreno.com/"
-      },
-      {
-        "time": "10:00",
-        "title": "Duomo / Piazza della Signoria",
-        "transport": "步行",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "13:00",
-        "title": "Uffizi Gallery",
-        "transport": "步行",
-        "notes": "預約門票",
-        "estimate": 29,
-        "url": "https://www.uffizi.it/en/tickets"
-      },
-      {
-        "time": "15:45",
-        "title": "Ponte Vecchio / Piazzale Michelangelo",
-        "transport": "步行約30分鐘至觀景台",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "19:00",
-        "title": "返回羅馬",
-        "transport": "高鐵約90分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "佛羅倫斯",
-    "pace": "適中",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2026-12-30",
-    "title": "古羅馬",
-    "activities": [
-      {
-        "time": "09:30",
-        "title": "Colosseum",
-        "transport": "地鐵 B 線 Colosseo",
-        "notes": "預約聯票",
-        "estimate": 18,
-        "url": "https://ticketing.colosseo.it/en"
-      },
-      {
-        "time": "11:00",
-        "title": "Roman Forum / Palatine Hill",
-        "transport": "步行",
-        "notes": "聯票涵蓋",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "15:30",
-        "title": "Piazza Venezia / Vittoriano",
-        "transport": "步行約15分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "羅馬",
-    "pace": "適中",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2026-12-31",
-    "title": "公園與跨年",
-    "activities": [
-      {
-        "time": "10:30",
-        "title": "Villa Borghese / Pincio",
-        "transport": "步行",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "13:30",
-        "title": "Piazza del Popolo / Via del Corso",
-        "transport": "步行",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "21:00",
-        "title": "跨年活動（選擇性）",
-        "transport": "視官方公告",
-        "notes": "活動地點及交通未確認",
-        "estimate": 0,
-        "url": "https://www.turismoroma.it/en"
-      }
-    ],
-    "city": "羅馬",
-    "pace": "輕鬆",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-01",
-    "title": "Trastevere 慢遊",
-    "activities": [
-      {
-        "time": "11:00",
-        "title": "Campo de’ Fiori / Ponte Sisto",
-        "transport": "步行",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "13:00",
-        "title": "Trastevere / Santa Maria",
-        "transport": "步行",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "15:30",
-        "title": "Janiculum Hill",
-        "transport": "步行約25分鐘",
-        "notes": "元旦以戶外景點為主",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "羅馬",
-    "pace": "輕鬆",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-02",
-    "title": "龐貝與拿坡里",
-    "activities": [
-      {
-        "time": "07:30",
-        "title": "Roma → Napoli Centrale",
-        "transport": "高鐵約75分鐘",
-        "notes": "來回預算",
-        "estimate": 60,
-        "url": "https://www.trenitalia.com/"
-      },
-      {
-        "time": "09:00",
-        "title": "Napoli → Pompei Scavi",
-        "transport": "Circumvesuviana 約40分鐘",
-        "notes": "來回預算",
-        "estimate": 8,
-        "url": ""
-      },
-      {
-        "time": "10:00",
-        "title": "Pompeii Archaeological Park",
-        "transport": "步行",
-        "notes": "票價待確認",
-        "estimate": 25,
-        "url": "https://pompeiisites.org/en/buy-tickets/"
-      },
-      {
-        "time": "15:15",
-        "title": "Naples 老城 / Pizza",
-        "transport": "火車返回拿坡里",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "20:00",
-        "title": "返回羅馬",
-        "transport": "高鐵約75分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "龐貝・拿坡里",
-    "pace": "適中",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-03",
-    "title": "羅馬彈性日",
-    "activities": [
-      {
-        "time": "10:00",
-        "title": "免費博物館日或市區補遊",
-        "transport": "步行／地鐵",
-        "notes": "確認免費首週日政策與入場安排",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "16:00",
-        "title": "回飯店整理行李",
-        "transport": "步行／地鐵",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "羅馬",
-    "pace": "輕鬆",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-04",
-    "title": "飛往巴塞隆納・哥德區",
-    "activities": [
-      {
-        "time": "04:15",
-        "title": "飯店 → FCO",
-        "transport": "預約計程車約45分鐘",
-        "notes": "符合固定費率區域時每車估算",
-        "estimate": 55,
-        "url": ""
-      },
-      {
-        "time": "07:25",
-        "title": "FCO → BCN",
-        "transport": "航班",
-        "notes": "09:15 抵達",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "10:30",
-        "title": "BCN → 市區飯店",
-        "transport": "Aerobús 約35–45分鐘",
-        "notes": "寄放行李；依航廈搭 A1/A2",
-        "estimate": 8,
-        "url": "https://aerobusbarcelona.es/"
-      },
-      {
-        "time": "13:30",
-        "title": "La Rambla / La Boqueria",
-        "transport": "步行",
-        "notes": "午餐；確認市場營業",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "15:00",
-        "title": "Barri Gòtic / Barcelona Cathedral / Plaça Reial",
-        "transport": "步行約10–20分鐘",
-        "notes": "教堂外觀免費，內部另購票",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "17:00",
-        "title": "El Born / Santa Maria del Mar",
-        "transport": "步行約15分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "巴塞隆納",
-    "pace": "輕鬆",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-05",
-    "title": "高第建築與三王節遊行",
-    "activities": [
-      {
-        "time": "09:30",
-        "title": "Sagrada Família",
-        "transport": "地鐵 L2/L5",
-        "notes": "建議提前預約；預留90分鐘",
-        "estimate": 30,
-        "url": "https://sagradafamilia.org/en/tickets"
-      },
-      {
-        "time": "12:00",
-        "title": "Recinte Modernista de Sant Pau 外觀",
-        "transport": "步行約15分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "14:30",
-        "title": "Park Güell",
-        "transport": "公車或地鐵加步行約35–45分鐘",
-        "notes": "預約時段",
-        "estimate": 18,
-        "url": "https://parkguell.barcelona/en"
-      },
-      {
-        "time": "18:00",
-        "title": "Cavalcada de Reis 三王節遊行",
-        "transport": "地鐵／步行",
-        "notes": "傳統1月5日舉行；2027路線與時間待官方公告",
-        "estimate": 0,
-        "url": "https://www.barcelona.cat/"
-      }
-    ],
-    "city": "巴塞隆納",
-    "pace": "適中",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-06",
-    "title": "蒙特惠奇山與海邊",
-    "activities": [
-      {
-        "time": "10:30",
-        "title": "Plaça d’Espanya / MNAC 外觀",
-        "transport": "地鐵 L1/L3",
-        "notes": "三王節假日；不依賴室內景點",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "12:00",
-        "title": "Montjuïc 公園與觀景點",
-        "transport": "步行／150號公車",
-        "notes": "纜車與城堡如營業可自費選擇",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "15:00",
-        "title": "Barceloneta / Port Vell",
-        "transport": "公車／地鐵約35–45分鐘",
-        "notes": "海邊散步，日落前抵達",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "巴塞隆納",
-    "pace": "輕鬆",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-07",
-    "title": "蒙塞拉特一日遊",
-    "activities": [
-      {
-        "time": "08:30",
-        "title": "Plaça Espanya → Montserrat",
-        "transport": "FGC R5 + 齒軌火車或纜車",
-        "notes": "約90分鐘；來回交通預算，選對轉乘站",
-        "estimate": 30,
-        "url": "https://www.fgc.cat/en/"
-      },
-      {
-        "time": "10:30",
-        "title": "Montserrat Monastery",
-        "transport": "步行",
-        "notes": "聖殿、黑面聖母等依需求預約",
-        "estimate": 0,
-        "url": "https://www.montserratvisita.com/en/"
-      },
-      {
-        "time": "13:00",
-        "title": "午餐及短程觀景步道",
-        "transport": "步行",
-        "notes": "視冬季天氣與步道狀況調整",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "15:30",
-        "title": "返回巴塞隆納",
-        "transport": "齒軌／纜車 + R5 約90分鐘",
-        "notes": "",
-        "estimate": 0,
-        "url": ""
-      },
-      {
-        "time": "18:00",
-        "title": "Passeig de Gràcia / Casa Batlló / La Pedrera 外觀",
-        "transport": "步行",
-        "notes": "如想參觀內部需另訂票",
-        "estimate": 0,
-        "url": ""
-      }
-    ],
-    "city": "蒙塞拉特",
-    "pace": "適中",
-    "summary": "依當日交通及開放時間彈性調整。"
-  },
-  {
-    "date": "2027-01-08",
-    "title": "離開巴塞隆納",
-    "activities": [
-      {
-        "time": "待確認",
-        "title": "飯店退房 → BCN",
-        "transport": "Aerobús 或地鐵 L9 Sud",
-        "notes": "航班時間未提供；建議依航班倒推，國際航班預留2–3小時",
-        "estimate": 8,
-        "url": "https://aerobusbarcelona.es/"
-      }
-    ],
-    "city": "巴塞隆納",
-    "pace": "輕鬆",
-    "summary": "依當日交通及開放時間彈性調整。"
-  }
-]
+  "days": [
+    {
+      "date": "2026-12-26",
+      "title": "抵達義大利",
+      "activities": [
+        {
+          "time": "18:35",
+          "title": "抵達 FCO 機場",
+          "transport": "航班抵達",
+          "notes": "入境、領取行李預留約 60–75 分鐘。",
+          "estimate": 0,
+          "category": "航班",
+          "map": "Fiumicino Airport"
+        },
+        {
+          "time": "20:00 – 20:50",
+          "title": "FCO → 飯店",
+          "category": "交通",
+          "transport": "機場排班計程車 · 約 30–50 分鐘",
+          "notes": "城牆外按表計費，預留每車 €50–80，實收待確認。 出關後至正規排班區，排隊另計。若想省車資，可改搭下列火車方案。",
+          "origin": "Fiumicino Aeroporto, FCO, Italy",
+          "map": "@italy",
+          "mode": "driving",
+          "alternative": "airportTrain"
+        },
+        {
+          "time": "21:00",
+          "title": "飯店入住與晚餐",
+          "category": "住宿",
+          "transport": "依抵達時間辦理入住",
+          "notes": "晚到請先確認餐廳供餐時間。",
+          "map": "@italy"
+        }
+      ],
+      "city": "羅馬",
+      "pace": "輕鬆",
+      "summary": "抵達後直接入住，不安排需要預約的景點。"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "羅馬歷史中心",
+      "activities": [
+        {
+          "time": "08:00",
+          "title": "飯店 → 納沃納廣場",
+          "category": "交通",
+          "transport": "762 → Metro B · 約85–115 分鐘",
+          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車，經 Via dei Fori Imperiali 步行約 30 分鐘。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Piazza Navona, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "10:00",
+          "title": "Piazza Navona",
+          "transport": "步行",
+          "notes": "",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "12:15",
+          "title": "Pantheon",
+          "transport": "步行約7分鐘",
+          "notes": "週日 10:30 彌撒，觀光入場依禮拜結束時間調整。全票 €7。",
+          "estimate": 7,
+          "url": "https://www.museiitaliani.it/"
+        },
+        {
+          "time": "14:00",
+          "title": "Trevi Fountain",
+          "transport": "步行約8分鐘",
+          "notes": "廣場遠觀免費，近池區預留 €2。",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "15:30",
+          "title": "Spanish Steps / Via dei Condotti",
+          "transport": "步行約10分鐘",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Piazza di Spagna, Roma"
+        },
+        {
+          "time": "17:30",
+          "title": "西班牙廣場 → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約65–95 分鐘",
+          "notes": "Spagna 搭 A 線往 Anagnina 至 Termini，站內轉車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
+          "origin": "Piazza di Spagna, Roma",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ],
+      "city": "羅馬",
+      "pace": "適中",
+      "summary": "週日預留候車時間，萬神殿安排在彌撒後。"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "梵蒂岡",
+      "activities": [
+        {
+          "time": "06:40",
+          "title": "飯店 → 梵蒂岡博物館",
+          "category": "交通",
+          "transport": "762 → Metro B · 約85–110 分鐘",
+          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Termini 站內轉 A 線往 Battistini，Ottaviano 下車步行約 15 分鐘。若 07:10 仍未上車，改叫車。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Ingresso Musei Vaticani, Viale Vaticano, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "09:00",
+          "title": "Vatican Museums / Sistine Chapel",
+          "transport": "由 Ottaviano 步行抵達入口",
+          "notes": "預約時段；預留3小時",
+          "estimate": 25,
+          "url": "https://tickets.museivaticani.va/",
+          "map": "Ingresso Musei Vaticani, Viale Vaticano, Roma"
+        },
+        {
+          "time": "13:30",
+          "title": "St Peter’s Basilica",
+          "transport": "步行約20分鐘",
+          "notes": "教堂一般免費；安檢排隊",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "16:00",
+          "title": "Castel Sant’Angelo 外觀及橋",
+          "transport": "步行約15分鐘",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Castel Sant’Angelo, Roma"
+        },
+        {
+          "time": "17:15",
+          "title": "聖天使堡 → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約85–115 分鐘",
+          "notes": "步行約 20 分鐘到 Lepanto，搭 A 線往 Anagnina 至 Termini 轉車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
+          "origin": "Castel Sant’Angelo, Roma",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ],
+      "city": "梵蒂岡",
+      "pace": "適中",
+      "summary": "提早出門，預留入館排隊時間。"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "佛羅倫斯一日遊",
+      "activities": [
+        {
+          "time": "06:00",
+          "title": "飯店 → Roma Termini",
+          "category": "交通",
+          "transport": "預約計程車 · 約 30–50 分鐘",
+          "notes": "每車估 €30–50，未預訂。預留至少 70 分鐘進站及候車。清晨 762 班距較長，若改搭公車轉 B 線，須先查首班能否趕上。",
+          "origin": "@italy",
+          "map": "Roma Termini, Roma",
+          "mode": "driving"
+        },
+        {
+          "time": "08:00",
+          "title": "Roma Termini → Firenze SMN",
+          "transport": "高鐵約90分鐘",
+          "notes": "高鐵來回預算，時間為目標班次，訂票後再核對。",
+          "estimate": 60,
+          "url": "https://www.italotreno.com/",
+          "origin": "Roma Termini, Roma",
+          "map": "Firenze Santa Maria Novella, Firenze",
+          "mode": "transit"
+        },
+        {
+          "time": "10:00",
+          "title": "Duomo / Piazza della Signoria",
+          "transport": "步行",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Duomo di Firenze"
+        },
+        {
+          "time": "13:00",
+          "title": "Uffizi Gallery",
+          "transport": "步行",
+          "notes": "預約門票",
+          "estimate": 29,
+          "url": "https://www.uffizi.it/en/tickets"
+        },
+        {
+          "time": "15:45",
+          "title": "Ponte Vecchio / Piazzale Michelangelo",
+          "transport": "步行約30分鐘至觀景台",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Ponte Vecchio, Firenze"
+        },
+        {
+          "time": "17:35",
+          "title": "返回 Firenze SMN",
+          "category": "交通",
+          "transport": "步行約 35–45 分鐘",
+          "notes": "預留找月台及候車時間，步行免費。",
+          "origin": "Piazzale Michelangelo, Firenze",
+          "map": "Firenze Santa Maria Novella, Firenze",
+          "mode": "walking"
+        },
+        {
+          "time": "19:00",
+          "title": "返回羅馬",
+          "transport": "高鐵約90分鐘",
+          "notes": "費用已列入去程。預估抵達 20:30，實際車次待確認。",
+          "estimate": 0,
+          "url": "",
+          "origin": "Firenze Santa Maria Novella, Firenze",
+          "map": "Roma Termini, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "20:50",
+          "title": "Roma Termini → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約60–100 分鐘",
+          "notes": "抵站後依即時班次轉乘。若 762 等候超過 25 分鐘，從 Laurentina 改叫車，另估 €12–25／車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
+          "origin": "Roma Termini, Roma",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ],
+      "city": "佛羅倫斯",
+      "pace": "適中",
+      "summary": "預約清晨接送，08:00 高鐵為規劃時間。"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "古羅馬",
+      "activities": [
+        {
+          "time": "07:35",
+          "title": "飯店 → 競技場",
+          "category": "交通",
+          "transport": "762 → Metro B · 約 65–90 分鐘",
+          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 站下車，預留安檢時間。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Colosseo, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "09:30",
+          "title": "Colosseum",
+          "transport": "地鐵 B 線 Colosseo",
+          "notes": "預約聯票",
+          "estimate": 18,
+          "url": "https://ticketing.colosseo.it/en"
+        },
+        {
+          "time": "11:00",
+          "title": "Roman Forum / Palatine Hill",
+          "transport": "步行",
+          "notes": "聯票涵蓋",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "15:30",
+          "title": "Piazza Venezia / Vittoriano",
+          "transport": "步行約15分鐘",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Piazza Venezia, Roma"
+        },
+        {
+          "time": "17:00",
+          "title": "威尼斯廣場 → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約65–95 分鐘",
+          "notes": "步行約 20 分鐘至 Colosseo 站。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
+          "origin": "Piazza Venezia, Roma",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ],
+      "city": "羅馬",
+      "pace": "適中",
+      "summary": "先到競技場，再步行逛古羅馬區。"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "公園與跨年",
+      "activities": [
+        {
+          "time": "08:30",
+          "title": "飯店 → Pincio",
+          "category": "交通",
+          "transport": "762 → Metro B · 約80–110 分鐘",
+          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Termini 轉 A 線往 Battistini，Flaminio 下車步行約 15 分鐘上坡。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Terrazza del Pincio, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "10:30",
+          "title": "Villa Borghese / Pincio",
+          "transport": "步行",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Terrazza del Pincio, Roma"
+        },
+        {
+          "time": "13:30",
+          "title": "Piazza del Popolo / Via del Corso",
+          "transport": "步行",
+          "notes": "",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "18:30",
+          "title": "人民廣場 → 跨年會場",
+          "category": "交通",
+          "transport": "Metro A → B · 約 40–65 分鐘",
+          "notes": "Flaminio 搭 A 線往 Anagnina 至 Termini，轉 B 線往 Laurentina 至 Circo Massimo。若封站，在 Colosseo 下車依管制步行。估 €1.50／人。",
+          "origin": "Piazza del Popolo, Roma",
+          "map": "Circo Massimo, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "21:00",
+          "title": "跨年音樂會（選擇性）",
+          "transport": "Circo Massimo",
+          "notes": "依現場管制進場，先與司機約好管制區外的集合點。",
+          "estimate": 0,
+          "url": "https://www.turismoroma.it/it/node/181237",
+          "map": "Circo Massimo, Roma"
+        },
+        {
+          "time": "翌日 00:30",
+          "title": "跨年會場 → 飯店",
+          "category": "交通",
+          "transport": "預約計程車 · 約 30–60 分鐘",
+          "notes": "散場步行與等車另計，估 €35–65／車。地鐵末班 02:30 從端點發車，762 未延駛。若叫不到車，確認車站開放後搭 B 線至 Laurentina（€1.50／人），末段先確認有車接送，另估 €15–30／車。",
+          "origin": "Circo Massimo, Roma",
+          "map": "@italy",
+          "mode": "driving"
+        }
+      ],
+      "city": "羅馬",
+      "pace": "輕鬆",
+      "summary": "一般公車最晚 21:00 從端點發車，跨年後另約接送。"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Trastevere 慢遊",
+      "activities": [
+        {
+          "time": "09:00",
+          "title": "飯店 → 鮮花廣場",
+          "category": "交通",
+          "transport": "762 → Metro B · 約85–120 分鐘",
+          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車，步行約 30 分鐘至廣場。假日久候可順延。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Campo de’ Fiori, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "11:00",
+          "title": "Campo de’ Fiori / Ponte Sisto",
+          "transport": "步行",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Campo de’ Fiori, Roma"
+        },
+        {
+          "time": "13:00",
+          "title": "Trastevere / Santa Maria",
+          "transport": "步行",
+          "notes": "元旦彌撒與開放時段待確認，遇禮拜改逛教堂前廣場。",
+          "estimate": 0,
+          "url": "",
+          "map": "Basilica di Santa Maria in Trastevere, Roma"
+        },
+        {
+          "time": "15:30",
+          "title": "Janiculum Hill",
+          "transport": "步行約25分鐘",
+          "notes": "元旦以戶外景點為主",
+          "estimate": 0,
+          "url": "",
+          "map": "Piazzale Giuseppe Garibaldi, Gianicolo, Roma"
+        },
+        {
+          "time": "16:30",
+          "title": "賈尼科洛山 → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約100–145 分鐘",
+          "notes": "下坡步行約 30 分鐘至 Viale di Trastevere，搭 H 往 Termini 至終點，轉地鐵。若超過 100 分鐘須補票。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
+          "origin": "Piazzale Giuseppe Garibaldi, Gianicolo, Roma",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ],
+      "city": "羅馬",
+      "pace": "輕鬆",
+      "summary": "元旦 08:00–23:30 採假日時刻。以戶外散步為主，市集與店家可能休息。"
+    },
+    {
+      "date": "2027-01-02",
+      "title": "龐貝與拿坡里",
+      "activities": [
+        {
+          "time": "05:30",
+          "title": "飯店 → Roma Termini",
+          "category": "交通",
+          "transport": "預約計程車 · 約 30–50 分鐘",
+          "notes": "每車估 €30–50，未預訂。預留至少 70 分鐘進站及候車。清晨 762 班距較長，若改搭公車轉 B 線，須先查首班能否趕上。",
+          "origin": "@italy",
+          "map": "Roma Termini, Roma",
+          "mode": "driving"
+        },
+        {
+          "time": "07:30",
+          "title": "Roma → Napoli Centrale",
+          "transport": "高鐵約75分鐘",
+          "notes": "高鐵來回預算，時間為目標班次，訂票後再核對。",
+          "estimate": 60,
+          "url": "https://www.trenitalia.com/",
+          "origin": "Roma Termini, Roma",
+          "map": "Napoli Centrale, Napoli",
+          "mode": "transit"
+        },
+        {
+          "time": "09:25",
+          "title": "Napoli → Pompei Scavi",
+          "transport": "Circumvesuviana 約40分鐘",
+          "notes": "從 Centrale 下樓到 Piazza Garibaldi，搭 EAV 往 Sorrento，來回預算，班次待核對。",
+          "estimate": 8,
+          "url": "",
+          "origin": "Napoli Piazza Garibaldi, EAV",
+          "map": "Pompei Scavi - Villa dei Misteri",
+          "mode": "transit"
+        },
+        {
+          "time": "10:30",
+          "title": "Pompeii Archaeological Park",
+          "transport": "步行",
+          "notes": "票價待確認",
+          "estimate": 25,
+          "url": "https://pompeiisites.org/en/buy-tickets/",
+          "map": "Porta Marina, Pompei"
+        },
+        {
+          "time": "13:45",
+          "title": "龐貝 → 拿坡里",
+          "category": "交通",
+          "transport": "步行 + Circumvesuviana 約 60–90 分鐘",
+          "notes": "Pompei Scavi 搭往 Napoli 方向至 Piazza Garibaldi，費用已列入去程。",
+          "origin": "Pompei Scavi - Villa dei Misteri",
+          "map": "Napoli Piazza Garibaldi",
+          "mode": "transit"
+        },
+        {
+          "time": "15:45",
+          "title": "Naples 老城 / Pizza",
+          "transport": "步行約 25 分鐘",
+          "notes": "",
+          "estimate": 0,
+          "url": "",
+          "map": "Via San Gregorio Armeno, Napoli"
+        },
+        {
+          "time": "18:45",
+          "title": "返回 Napoli Centrale",
+          "category": "交通",
+          "transport": "步行約 20–30 分鐘",
+          "notes": "預留找月台及候車時間，步行免費。",
+          "origin": "Via San Gregorio Armeno, Napoli",
+          "map": "Napoli Centrale, Napoli",
+          "mode": "walking"
+        },
+        {
+          "time": "20:00",
+          "title": "返回羅馬",
+          "transport": "高鐵約75分鐘",
+          "notes": "費用已列入去程。預估抵達 21:15，實際車次待確認。",
+          "estimate": 0,
+          "url": "",
+          "origin": "Napoli Centrale, Napoli",
+          "map": "Roma Termini, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "21:45",
+          "title": "Roma Termini → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約60–100 分鐘",
+          "notes": "抵站後依即時班次轉乘。若 762 等候超過 25 分鐘，從 Laurentina 改叫車，另估 €12–25／車。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。",
+          "origin": "Roma Termini, Roma",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ],
+      "city": "龐貝・拿坡里",
+      "pace": "適中",
+      "summary": "07:30 高鐵為規劃時間，抵達拿坡里後預留 40 分鐘轉車。"
+    },
+    {
+      "date": "2027-01-03",
+      "title": "羅馬彈性日",
+      "activities": [
+        {
+          "time": "08:00",
+          "title": "飯店 → 市區補遊",
+          "category": "交通",
+          "transport": "762 → Metro B · 約70–95 分鐘",
+          "notes": "步行至 Arcidiacono，搭 762 至 Gaurico／Laurentina，轉 B 線往 Rebibbia 或 Jonio。Colosseo 下車。 單程估 €1.50／人。",
+          "origin": "@italy",
+          "map": "Colosseo, Roma",
+          "mode": "transit"
+        },
+        {
+          "time": "10:00",
+          "title": "免費博物館日或市區補遊",
+          "transport": "步行／地鐵",
+          "notes": "暫以 Colosseo 周邊為集合點，首週日免費政策、名額及開放時間待確認。",
+          "estimate": 0,
+          "url": "",
+          "map": "Colosseo, Roma"
+        },
+        {
+          "time": "16:00",
+          "title": "Colosseo → 飯店",
+          "category": "交通",
+          "transport": "Metro B → 762 · 約65–95 分鐘",
+          "notes": "回 Colosseo 站。 搭 B 線往 Laurentina，出站至 Gaurico 搭 762 經 Gradi 至 Arcidiacono，步行回飯店。單程估 €1.50／人。 回房整理行李並再次確認明早接車。",
+          "origin": "Colosseo, Roma",
+          "map": "@italy",
+          "mode": "transit"
+        }
+      ],
+      "city": "羅馬",
+      "pace": "輕鬆",
+      "summary": "下午提早回飯店，準備隔天清晨退房。"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "飛往巴塞隆納・哥德區",
+      "activities": [
+        {
+          "time": "04:00 – 04:50",
+          "title": "飯店退房 → FCO",
+          "category": "交通",
+          "transport": "預約計程車 · 約 30–50 分鐘",
+          "notes": "03:40 退房，前晚請櫃台確認車輛、航廈及備援電話。預計起飛前至少 2 小時 35 分抵達，依航空公司要求提前。城牆外按表計費，預留每車 €50–80，實收待確認。",
+          "origin": "@italy",
+          "map": "Fiumicino Aeroporto, FCO, Italy",
+          "mode": "driving"
+        },
+        {
+          "time": "07:25",
+          "title": "FCO → BCN",
+          "transport": "航班",
+          "notes": "09:15 抵達",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "10:30",
+          "title": "BCN → 市區飯店",
+          "transport": "Aerobús 約35–45分鐘",
+          "notes": "寄放行李；依航廈搭 A1/A2",
+          "estimate": 8,
+          "url": "https://aerobusbarcelona.es/"
+        },
+        {
+          "time": "13:30",
+          "title": "La Rambla / La Boqueria",
+          "transport": "步行",
+          "notes": "午餐；確認市場營業",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "15:00",
+          "title": "Barri Gòtic / Barcelona Cathedral / Plaça Reial",
+          "transport": "步行約10–20分鐘",
+          "notes": "教堂外觀免費，內部另購票",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "17:00",
+          "title": "El Born / Santa Maria del Mar",
+          "transport": "步行約15分鐘",
+          "notes": "",
+          "estimate": 0,
+          "url": ""
+        }
+      ],
+      "city": "巴塞隆納",
+      "pace": "輕鬆",
+      "summary": "依當日交通及開放時間彈性調整。"
+    },
+    {
+      "date": "2027-01-05",
+      "title": "高第建築與三王節遊行",
+      "activities": [
+        {
+          "time": "09:30",
+          "title": "Sagrada Família",
+          "transport": "地鐵 L2/L5",
+          "notes": "建議提前預約；預留90分鐘",
+          "estimate": 30,
+          "url": "https://sagradafamilia.org/en/tickets"
+        },
+        {
+          "time": "12:00",
+          "title": "Recinte Modernista de Sant Pau 外觀",
+          "transport": "步行約15分鐘",
+          "notes": "",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "14:30",
+          "title": "Park Güell",
+          "transport": "公車或地鐵加步行約35–45分鐘",
+          "notes": "預約時段",
+          "estimate": 18,
+          "url": "https://parkguell.barcelona/en"
+        },
+        {
+          "time": "18:00",
+          "title": "Cavalcada de Reis 三王節遊行",
+          "transport": "地鐵／步行",
+          "notes": "傳統1月5日舉行；2027路線與時間待官方公告",
+          "estimate": 0,
+          "url": "https://www.barcelona.cat/"
+        }
+      ],
+      "city": "巴塞隆納",
+      "pace": "適中",
+      "summary": "依當日交通及開放時間彈性調整。"
+    },
+    {
+      "date": "2027-01-06",
+      "title": "蒙特惠奇山與海邊",
+      "activities": [
+        {
+          "time": "10:30",
+          "title": "Plaça d’Espanya / MNAC 外觀",
+          "transport": "地鐵 L1/L3",
+          "notes": "三王節假日；不依賴室內景點",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "12:00",
+          "title": "Montjuïc 公園與觀景點",
+          "transport": "步行／150號公車",
+          "notes": "纜車與城堡如營業可自費選擇",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "15:00",
+          "title": "Barceloneta / Port Vell",
+          "transport": "公車／地鐵約35–45分鐘",
+          "notes": "海邊散步，日落前抵達",
+          "estimate": 0,
+          "url": ""
+        }
+      ],
+      "city": "巴塞隆納",
+      "pace": "輕鬆",
+      "summary": "依當日交通及開放時間彈性調整。"
+    },
+    {
+      "date": "2027-01-07",
+      "title": "蒙塞拉特一日遊",
+      "activities": [
+        {
+          "time": "08:30",
+          "title": "Plaça Espanya → Montserrat",
+          "transport": "FGC R5 + 齒軌火車或纜車",
+          "notes": "約90分鐘；來回交通預算，選對轉乘站",
+          "estimate": 30,
+          "url": "https://www.fgc.cat/en/"
+        },
+        {
+          "time": "10:30",
+          "title": "Montserrat Monastery",
+          "transport": "步行",
+          "notes": "聖殿、黑面聖母等依需求預約",
+          "estimate": 0,
+          "url": "https://www.montserratvisita.com/en/"
+        },
+        {
+          "time": "13:00",
+          "title": "午餐及短程觀景步道",
+          "transport": "步行",
+          "notes": "視冬季天氣與步道狀況調整",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "15:30",
+          "title": "返回巴塞隆納",
+          "transport": "齒軌／纜車 + R5 約90分鐘",
+          "notes": "",
+          "estimate": 0,
+          "url": ""
+        },
+        {
+          "time": "18:00",
+          "title": "Passeig de Gràcia / Casa Batlló / La Pedrera 外觀",
+          "transport": "步行",
+          "notes": "如想參觀內部需另訂票",
+          "estimate": 0,
+          "url": ""
+        }
+      ],
+      "city": "蒙塞拉特",
+      "pace": "適中",
+      "summary": "依當日交通及開放時間彈性調整。"
+    },
+    {
+      "date": "2027-01-08",
+      "title": "離開巴塞隆納",
+      "activities": [
+        {
+          "time": "待確認",
+          "title": "飯店退房 → BCN",
+          "transport": "Aerobús 或地鐵 L9 Sud",
+          "notes": "航班時間未提供；建議依航班倒推，國際航班預留2–3小時",
+          "estimate": 8,
+          "url": "https://aerobusbarcelona.es/"
+        }
+      ],
+      "city": "巴塞隆納",
+      "pace": "輕鬆",
+      "summary": "依當日交通及開放時間彈性調整。"
+    }
+  ]
+}
