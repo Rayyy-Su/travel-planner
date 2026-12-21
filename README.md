@@ -7,4 +7,4 @@
 - 活動可填 title、transport、notes、estimate（歐元）、category 和 url。map 是目的地，origin 是起點，飯店可用 @italy 或 @spain。mode 預設 transit，亦可填 driving 或 walking。via 會額外產生分段路線。alternative 對應義大利 routes 裡的 id。
 - 車資與車程為規劃參考，實際班次和臨時管制請查住宿與交通頁的來源。
 
-本機預覽請執行 `python3 -m http.server 8000 --bind 127.0.0.1`，再開啟 http://127.0.0.1:8000/ 。直接雙擊 HTML 可能無法載入 JSON。
+本機預覽請執行 `python3 -m http.server 8000 --bind 127.0.0.1`，再開啟 http://127.0.0.1:8000/ 。若直接雙擊 index.html，請依畫面提示選取同一資料夾的 itinerary.json。更新 app.js 時請同步調整 index.html 引用的版本號，避免瀏覽器沿用舊程式。

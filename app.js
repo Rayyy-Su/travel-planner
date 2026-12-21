@@ -171,7 +171,65 @@ $('share').onclick = async () => {
   }
 };
 
-fetch('./itinerary.json', {cache: 'no-store'})
-  .then(r => { if (!r.ok) throw Error(); return r.json(); })
-  .then(data => { ({days, stays} = data); render(); })
-  .catch(() => { $('panel').textContent = '無法載入行程，請使用 GitHub Pages 或本機 HTTP 伺服器。'; });
+const localFile = location.protocol === 'file:';
+
+function showLoadOptions(message) {
+  days = [];
+  $('dates').hidden = true;
+  const box = E('div', null, 'heading');
+  box.append(E('h2', localFile ? '開啟本機行程' : '行程載入失敗'), E('p', message));
+  if (localFile) {
+    const input = E('input');
+    input.type = 'file';
+    input.accept = '.json,application/json';
+    input.style.maxWidth = '100%';
+    input.setAttribute('aria-label', '選取 itinerary.json');
+    input.onchange = () => {
+      if (input.files.length) loadItinerary(input.files[0]);
+    };
+    box.append(input);
+  } else {
+    const retry = E('button', '重新載入行程', 'date active');
+    retry.onclick = () => loadItinerary();
+    box.append(retry);
+  }
+  $('panel').replaceChildren(box);
+}
+
+async function loadItinerary(file) {
+  $('panel').textContent = '載入行程中…';
+  let message = file ? '無法讀取檔案，請重新選取 itinerary.json。' : '無法連線，請檢查網路後重試。';
+  try {
+    let source;
+    if (file) {
+      source = await file.text();
+    } else {
+      const response = await fetch('./itinerary.json?v=2', {cache: 'no-store'});
+      if (!response.ok) {
+        showLoadOptions('無法取得 itinerary.json（HTTP ' + response.status + '），請確認行程檔已發布。');
+        return;
+      }
+      source = await response.text();
+    }
+    message = 'itinerary.json 格式有誤，請檢查 JSON 語法。';
+    const data = JSON.parse(source);
+    if (!Array.isArray(data?.days) || !data.days.length ||
+        !countries.every(id => Array.isArray(data.stays?.[id]?.routes))) {
+      showLoadOptions('行程資料版本不符，請確認 itinerary.json 包含新版 stays 和 days 欄位。');
+      return;
+    }
+    message = '無法顯示行程，請檢查日期和活動欄位。';
+    ({days, stays} = data);
+    render();
+  } catch (error) {
+    console.error(error);
+    showLoadOptions(message);
+  }
+}
+
+if (localFile) {
+  $('share').hidden = true;
+  showLoadOptions('請選取同一資料夾的 itinerary.json。檔案只會在這個瀏覽器中讀取。');
+} else {
+  loadItinerary();
+}
